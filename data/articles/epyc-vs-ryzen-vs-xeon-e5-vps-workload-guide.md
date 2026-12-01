@@ -38,3 +38,10 @@ AMD EPYC（如 7543P、7443P、7663）是云厂商与高性价比独立商家的
 下单开机后，建议通过[新购 VPS 验收测速指南](guide-benchmark.html)中的命令核对两项关键指标：
 1. 查看 `/proc/cpuinfo` 中的 `model name` 是否与宣传页一致（谨防宣传 EPYC 实际交付老旧 E5）。
 2. 观察 `top` 或 `vmstat` 中的 `%st`（Steal Time），正常空闲状态下应接近 `0.0%`；若长期高于 `5%–10%`，说明宿主机存在严重超售，应及时联系客服迁移宿主机或申请退款。
+
+```bash
+lscpu | grep -E "Model name|CPU\(s\)|MHz"
+vmstat 1 5
+```
+
+如需进一步结合架构与虚拟化类型做选型，可参考[KVM vs LXC / OpenVZ 深度对比](article-kvm-vs-lxc-openvz-deep-comparison.html)与[15 美元以下年付 VPS 选购指南](article-under-15-usd-annual-vps-selection.html)，或在[实时促销雷达](./)搜索 `9950X`、`EPYC` 快速定位对应机型。

@@ -10,7 +10,7 @@ from pathlib import Path
 from . import config
 
 _INLINE_CODE_RE = re.compile(r"`([^`]+)`")
-_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+|[^)\s]+\.html)\)")
+_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+|[^)\s]+\.html|\./|/)\)")
 _BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
 _ITALIC_RE = re.compile(r"(?<!\*)\*([^*]+)\*(?!\*)")
 
@@ -45,7 +45,8 @@ def _format_inline(text: str) -> str:
 
     def _repl_link(m: re.Match[str]) -> str:
         label = html.escape(m.group(1))
-        url = html.escape(m.group(2), quote=True)
+        raw_url = "/" if m.group(2) == "./" else m.group(2)
+        url = html.escape(raw_url, quote=True)
         if url.startswith(("http://", "https://")):
             return _stash(
                 f'<a href="{url}" target="_blank" rel="noopener">{label}</a>'
@@ -77,6 +78,18 @@ def md_to_html(md_text: str) -> str:
 
         if not stripped:
             i += 1
+            continue
+
+        # 围栏代码块
+        if stripped.startswith("```"):
+            code_lines: list[str] = []
+            i += 1
+            while i < n and not lines[i].strip().startswith("```"):
+                code_lines.append(lines[i].rstrip("\r"))
+                i += 1
+            if i < n and lines[i].strip().startswith("```"):
+                i += 1
+            out.append(f"<pre><code>{html.escape(chr(10).join(code_lines))}</code></pre>")
             continue
 
         # 标题
@@ -144,7 +157,7 @@ def md_to_html(md_text: str) -> str:
         i += 1
         while i < n:
             nxt = lines[i].strip()
-            if (not nxt or nxt.startswith(("#", "> ", "|"))
+            if (not nxt or nxt.startswith(("#", "> ", "|", "```"))
                     or re.match(r"^([-*]|\d+\.)\s+", nxt)):
                 break
             para_lines.append(nxt)
@@ -233,7 +246,34 @@ def render_articles_index_body(items: list[Article]) -> str:
     )
 
 
-def render_latest_articles_section(items: list[Article], limit: int = 4) -> str:
+def render_related_articles(
+    current: Article,
+    all_items: list[Article],
+    limit: int = 4,
+) -> str:
+    """渲染单篇文章底部的相关推荐与站内互链区块。"""
+    candidates = [a for a in all_items if a.slug != current.slug]
+    if not candidates:
+        return ""
+    candidates.sort(
+        key=lambda a: (a.category == current.category, a.date, a.slug),
+        reverse=True,
+    )
+    items_html = []
+    for art in candidates[:limit]:
+        items_html.append(
+            f'<li><a href="{html.escape(art.href)}">{html.escape(art.title)}</a>'
+            f' <span class="muted">({html.escape(art.category)} · {html.escape(art.date)})</span></li>'
+        )
+    return (
+        '<section class="related" aria-label="延伸阅读与相关文章">'
+        '<h2>延伸阅读与相关推荐</h2>'
+        f'<ul>{"".join(items_html)}</ul>'
+        '</section>'
+    )
+
+
+def render_latest_articles_section(items: list[Article], limit: int = 6) -> str:
     """渲染首页下方的最新专栏文章卡片区块。"""
     if not items:
         return ""

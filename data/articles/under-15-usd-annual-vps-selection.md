@@ -43,3 +43,12 @@ summary: 预算控制在每年 15 美元（约人民币 110 元）以内时，�
 - 开启 SSH 密钥登录并关闭密码登录（详见[新购 VPS 验收与安全指南](guide-benchmark.html)）。
 
 做好这五点，即使遇到极端情况，你也能在 15 分钟内带着全部数据无缝迁移到下一台高性价比机器上。
+
+## 六、 15 美元以内常见档位决策速查
+
+| 预算区间 | 常见配置特征 | 适用场景 | 延伸阅读 |
+| :--- | :--- | :--- | :--- |
+| `$1–$8/年` | NAT IPv4 或 IPv6-only，256MB–1GB RAM | 探针监控、Cloudflare 回源静态站、转发学习 | [NAT IPv4 vs 独立 IPv4 指南](article-nat-ipv4-vs-dedicated-ipv4-vps-port-forwarding-guide.html) |
+| `$9–$15/年` | 独立 IPv4 KVM，1C/1G–2G RAM，1TB–3TB 流量 | 个人博客、轻量 API、Docker Compose 小站 | [KVM vs LXC/OpenVZ 对比](article-kvm-vs-lxc-openvz-deep-comparison.html) |
+
+更多实时在档低价套餐可在[实时促销雷达](./)按「价格(低→高)」排序筛选，并建议配合[低成本 VPS 备份与迁移 SOP](article-low-cost-vps-backup-and-migration-sop.html)做好数据容灾。

@@ -33,4 +33,4 @@ CloudCone 主力机房位于 **美国洛杉矶 MultaCom（MC）** 机房：
 - **留意流量与邮箱端口策略**：为防止垃圾邮件滥用，新开实例默认可能会限制 SMTP（25 端口）出站；如需自建发信服务，需使用第三方 SMTP 中继（如 Resend / Mailgun）或提交工单说明用途申请解封。
 - **注意新开 IP 的可用性**：若分配到的 IP 存在连通性异常，按小时机器可直接销毁重建；年付促销款若刚开机即无法连通，可在面板付费更换 IP 或联系客服协助排查。
 
-你可以在[实时促销雷达](./)搜索 `CloudCone` 查看近期是否有新放出的年付特价或补货动态。
+你可以在[实时促销雷达](./)搜索 `CloudCone` 查看近期是否有新放出的年付特价或补货动态；如需横向对比同价位洛杉矶/圣何塞直连年付方案，可延伸阅读[RackNerd 黑五选购指南](article-racknerd-black-friday-buying-guide.html)、[国内访问常见优化线路深度解析](guide-routes.html)以及[低成本 VPS 异地备份与迁移 SOP](article-low-cost-vps-backup-and-migration-sop.html)。

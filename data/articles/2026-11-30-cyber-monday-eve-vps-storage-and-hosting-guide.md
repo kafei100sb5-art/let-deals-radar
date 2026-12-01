@@ -58,4 +58,4 @@ summary: 基于 2026 年 11 月 29 日最新采集的 19 条 LowEndBox 黑五/�
 
 1. **区分「母鸡/旗舰参数」与「最低价档位」**：在阅读促销帖或聚合数据时，部分多档位帖文（如 CloudServer、FlipperHost、Servitro）会把高配或母鸡规格一并列出。下单前务必核对 `$11.99/年` 或 `$12/年` 对应的是 `1GB RAM` 入门档，切勿误以为低价档位包含顶配内存与 50TB 流量。
 2. **核查非循环折扣的第二年账单**：本轮 19 条中超过六成未标注 `Recurring`。对于 `ServerCrate`（30% off）、`HostSailor`（70% off）或各类首年特价，务必在 WHMCS 结账页确认 `Recurring Amount`，避免明年续费翻倍（完整规则见[黑五续费与退款避坑指南](article-black-friday-vps-renewal-and-refund-pitfalls.html)）。
-3. **交付后 24 小时内完成硬件与路由验收**：无论是循环 KVM 还是 `$15/月` 大内存机器，开通后都建议参照[新购 VPS 验收测速指南](guide-benchmark.html)跑一遍基础性能与回程测试；若预算严格控制在 15 美元以内，也可结合[15 美元以内年付精选指南](article-under-15-usd-annual-vps-selection.html)与[实时促销雷达](./)的「循环折扣」筛选器做最终交叉比对。
+3. **交付后 24 小时内完成硬件与路由验收**：无论是循环 KVM 还是 `$15/月` 大内存机器，开通后都建议参照[新购 VPS 验收测速指南](guide-benchmark.html)跑一遍基础性能与回程测试；若预算严格控制在 15 美元以内，也可结合[15 美元以内年付精选指南](article-under-15-usd-annual-vps-selection.html)、[2026-12-02 后黑五全量 102 条数据补货观察](article-2026-12-02-post-black-friday-vps-restock-and-value-index.html)与[实时促销雷达](./)的「循环折扣」筛选器做最终交叉比对。

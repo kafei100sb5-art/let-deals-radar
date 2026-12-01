@@ -174,6 +174,8 @@ SITE_TEMPLATE = r"""<!DOCTYPE html>
 <title>@@TITLE@@</title>
 <meta name="description" content="@@DESC@@">
 @@CANONICAL@@
+@@OG_META@@
+@@JSON_LD@@
 @@EXTRA_HEAD@@
 <!-- 站点图标：沿用论坛的 LS 品牌图标，保持视觉一致。
      ico 供浏览器标签页（多尺寸），PNG 供 Android/PWA 与 iOS 主屏。 -->
@@ -695,16 +697,30 @@ def _render_article_page(
     description: str,
     body_html: str,
     extra_head: str = "",
+    og_type: str = "website",
+    json_ld: str = "",
 ) -> str:
     """使用统一样式与站群导航渲染独立静态文章/合规页面。"""
     title = html.escape(config.SITE_TITLE)
-    site_url = html.escape(config.SITE_URL or "/")
-    canonical = (f'<link rel="canonical" href="{site_url}/{slug}">'
+    site_url = html.escape(config.SITE_URL or "")
+    page_url = f"{site_url}/{slug}" if config.SITE_URL else f"/{slug}"
+    canonical = (f'<link rel="canonical" href="{page_url}">'
                  if config.SITE_URL else "")
+    og_meta = "\n".join([
+        f'<meta property="og:type" content="{html.escape(og_type, quote=True)}">',
+        f'<meta property="og:title" content="{html.escape(page_title, quote=True)}">',
+        f'<meta property="og:description" content="{html.escape(description, quote=True)}">',
+        f'<meta property="og:url" content="{page_url}">',
+        f'<meta property="og:site_name" content="{title}">',
+    ])
+    json_ld_tag = (
+        f'<script type="application/ld+json">{json_ld}</script>'
+        if json_ld else ""
+    )
     footer_line = (f"<div>{html.escape(config.SITE_FOOTER)}</div>"
                    if config.SITE_FOOTER else "")
     nav_items = [
-        ("./", "实时促销雷达"),
+        ("/", "实时促销雷达"),
         ("articles.html", "行情专栏"),
         ("about.html", "关于本站"),
         ("faq.html", "选购 FAQ"),
@@ -724,7 +740,14 @@ def _render_article_page(
 <title>{html.escape(page_title)} - {title}</title>
 <meta name="description" content="{html.escape(description, quote=True)}">
 {canonical}
+{og_meta}
+{json_ld_tag}
 {extra_head}
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f766e">
 <style>
 :root{{--bg:#f6f8f8;--card:#fff;--ink:#16181d;--muted:#6b7280;--line:#e5e7eb;--accent:#0f766e}}
 @media(prefers-color-scheme:dark){{:root{{--bg:#0f1214;--card:#171c1f;--ink:#e8eaed;--muted:#9aa0a6;--line:#272d33;--accent:#2dd4bf}}}}
@@ -742,7 +765,13 @@ p,li{{color:var(--ink);margin:6px 0}}
 table{{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}}
 th,td{{border:1px solid var(--line);padding:8px 10px;text-align:left}}
 th{{background:rgba(15,118,110,.08)}}
-code{{background:rgba(127,127,127,.14);padding:1px 5px;border-radius:4px;font-size:12.5px}}
+code{{background:rgba(127,127,127,.14);padding:1px 5px;border-radius:4px;font-size:12.5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}}
+pre{{background:rgba(127,127,127,.1);border:1px solid var(--line);border-radius:8px;padding:12px 14px;overflow-x:auto;margin:12px 0;line-height:1.55}}
+pre code{{background:none;padding:0;font-size:12.5px}}
+.note{{background:rgba(15,118,110,.06);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:10px 14px;margin:12px 0;color:var(--ink)}}
+.tag{{display:inline-block;background:rgba(127,127,127,.14);border-radius:5px;padding:1px 7px;font-size:12px}}
+.related{{margin-top:24px;padding-top:14px;border-top:1px solid var(--line)}}
+.related h2{{margin-top:0;font-size:15px}}
 .muted{{color:var(--muted);font-size:13px}}
 footer{{margin-top:24px;color:var(--muted);font-size:12px;line-height:1.8}}
 </style>
@@ -814,7 +843,13 @@ STATIC_GUIDE_PAGES = [
     <h2>3. 库存状态如何判定</h2>
     <p>许多用户最怕点开特价链接后发现已售罄。针对支持公开讨论串的数据源，解析器会自动读取帖子末页中<b>商家官方账号（Original Poster）</b>的最新发布回复，结合常见补货（Restock）与售罄（Sold Out / Out of Stock）关键词进行交叉判定；若商家未在帖内说明，则标注为「待确认」。</p>
     <h2>4. 独立性与免责说明</h2>
-    <p>本站仅提供公开市场信息的整理与检索，不代表任何云服务商的官方立场，也不对商家的服务稳定性做担保。在购买任何年付或特价 VPS 前，建议先查阅服务条款（TOS）、测试 Looking Glass 网络延迟，并做好异地数据备份。</p>""",
+    <p>本站仅提供公开市场信息的整理与检索，不代表任何云服务商的官方立场，也不对商家的服务稳定性做担保。在购买任何年付或特价 VPS 前，建议先查阅服务条款（TOS）、测试 Looking Glass 网络延迟，并做好异地数据备份。</p>
+    <h2>延伸阅读</h2>
+    <ul>
+      <li><a href="articles.html">查看全部 VPS 行情观察与深度评测专栏</a></li>
+      <li><a href="article-lowendtalk-restock-and-soldout-guide.html">如何看懂 LowEndTalk 促销帖的补货信号与优惠码规则</a></li>
+      <li><a href="article-black-friday-vps-renewal-and-refund-pitfalls.html">特价 VPS 续费与退款避坑指南</a></li>
+    </ul>""",
     ),
     (
         "faq.html",
@@ -844,7 +879,14 @@ STATIC_GUIDE_PAGES = [
     <h2>Q7：标配只有 IPv6 没有独立 IPv4 的机器能建站吗？</h2>
     <p>可以，但需要搭配 Cloudflare 等支持 IPv6 回源的 CDN 使用，或者通过 NAT IPv4 端口映射转发。如果需要在国内直连 SSH 管理，本机网络必须支持 IPv6，否则需要借助跳板机中转。</p>
     <h2>Q8：购买后发现 IP 不通或无法连接 SSH 怎么办？</h2>
-    <p>首先通过商家控制台的 VNC（noVNC）登录系统，确认防火墙是否放行了 SSH 端口（默认 22）以及网卡是否正确配置了网关；若 VNC 内可正常联网但外部无法 Ping 通，可能是分配到了被墙段 IP，可及时提交工单（Ticket）说明情况申请免费或付费更换 IP。</p>""",
+    <p>首先通过商家控制台的 VNC（noVNC）登录系统，确认防火墙是否放行了 SSH 端口（默认 22）以及网卡是否正确配置了网关；若 VNC 内可正常联网但外部无法 Ping 通，可能是分配到了被墙段 IP，可及时提交工单（Ticket）说明情况申请免费或付费更换 IP。</p>
+    <h2>延伸阅读与实操专题</h2>
+    <ul>
+      <li><a href="article-under-15-usd-annual-vps-selection.html">15 美元以内年付入门 VPS 精选指南</a></li>
+      <li><a href="article-kvm-vs-lxc-openvz-deep-comparison.html">KVM vs LXC / OpenVZ 虚拟化深度对比</a></li>
+      <li><a href="article-vps-ipv6-only-vs-dual-stack-guide.html">纯 IPv6 与双栈 VPS 建站与访问对比</a></li>
+      <li><a href="article-nat-ipv4-vs-dedicated-ipv4-vps-port-forwarding-guide.html">NAT IPv4 与独立 IPv4 VPS 建站及端口转发避坑指南</a></li>
+    </ul>""",
     ),
     (
         "guide-routes.html",
@@ -874,6 +916,13 @@ STATIC_GUIDE_PAGES = [
     <ul>
       <li><b>不要只看白天 Ping 值</b>：普通线路在凌晨和工作日上午延迟同样很低，真正拉开差距的是每晚 21:00–22:30 的丢包率与抖动。</li>
       <li><b>用 MTR 观察路由跳数</b>：关注路径中是否出现 <code>59.43.*.*</code>（电信 CN2）、<code>218.105.*.* / 210.51.*.*</code>（联通 9929）或 <code>223.120.*.*</code>（移动 CMI）等特征节点。</li>
+    </ul>
+    <h2>延伸阅读</h2>
+    <ul>
+      <li><a href="guide-benchmark.html">新购 VPS 验收与性能测试实操指南</a></li>
+      <li><a href="article-vps-ipv6-only-vs-dual-stack-guide.html">IPv6-Only 与双栈 VPS 在国内访问与建站场景的差异</a></li>
+      <li><a href="article-nat-ipv4-vs-dedicated-ipv4-vps-port-forwarding-guide.html">NAT IPv4 与独立 IPv4 VPS 建站及端口转发实战</a></li>
+      <li><a href="articles.html">浏览最新促销行情与机房实测专栏</a></li>
     </ul>""",
     ),
     (
@@ -902,7 +951,14 @@ STATIC_GUIDE_PAGES = [
       <li><b>启用系统防火墙</b>：使用 <code>ufw</code> 或 <code>firewalld</code> 仅放行必需端口（如 SSH、80、443）。</li>
       <li><b>开启 BBR 拥塞控制</b>：对于 Linux 4.9+ 内核的 KVM 机器，启用 TCP BBR 可显著提升高延迟或轻度丢包环境下的单线程传输效率。</li>
       <li><b>配置自动安全更新</b>：Debian/Ubuntu 系统可启用 <code>unattended-upgrades</code>，及时修补高危系统漏洞。</li>
-    </ol>""",
+    </ol>
+    <h2>延伸阅读</h2>
+    <ul>
+      <li><a href="article-epyc-vs-ryzen-vs-xeon-e5-vps-workload-guide.html">EPYC vs Ryzen vs Xeon E5：不同 CPU 架构适用场景与实测对比</a></li>
+      <li><a href="article-low-cost-vps-backup-and-migration-sop.html">低成本 VPS 数据备份与跨机房迁移标准流程（SOP）</a></li>
+      <li><a href="guide-routes.html">国内访问常见优化线路深度解析</a></li>
+      <li><a href="/">返回实时促销雷达看板</a></li>
+    </ul>""",
     ),
 ]
 
@@ -921,9 +977,27 @@ def build_site(payload: dict, out_dir=None, verbose: bool = True) -> str:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
     generated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    site_url = html.escape(config.SITE_URL or "")
+    home_url = f"{site_url}/" if config.SITE_URL else "/"
     canonical = ""
     if config.SITE_URL:
-        canonical = f'<link rel="canonical" href="{config.SITE_URL}/">'
+        canonical = f'<link rel="canonical" href="{home_url}">'
+
+    index_og = "\n".join([
+        '<meta property="og:type" content="website">',
+        f'<meta property="og:title" content="{html.escape(config.SITE_TITLE, quote=True)}">',
+        f'<meta property="og:description" content="{html.escape(config.SITE_DESC, quote=True)}">',
+        f'<meta property="og:url" content="{home_url}">',
+        f'<meta property="og:site_name" content="{html.escape(config.SITE_TITLE, quote=True)}">',
+    ])
+    website_ld = _json_for_script({
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": config.SITE_TITLE,
+        "description": config.SITE_DESC,
+        "url": home_url,
+    })
+    index_json_ld = f'<script type="application/ld+json">{website_ld}</script>'
 
     extra_head_parts = []
     gsc_verify = getattr(config, "GSC_VERIFY", "").strip()
@@ -944,6 +1018,8 @@ def build_site(payload: dict, out_dir=None, verbose: bool = True) -> str:
                 .replace("@@TITLE@@", html.escape(config.SITE_TITLE))
                 .replace("@@DESC@@", html.escape(config.SITE_DESC, quote=True))
                 .replace("@@CANONICAL@@", canonical)
+                .replace("@@OG_META@@", index_og)
+                .replace("@@JSON_LD@@", index_json_ld)
                 .replace("@@EXTRA_HEAD@@", extra_head)
                 .replace("@@DATA@@", _json_for_script(payload))
                 .replace("@@COUNT@@", str(payload.get("count", 0)))
@@ -994,16 +1070,42 @@ def build_site(payload: dict, out_dir=None, verbose: bool = True) -> str:
             '<div style="margin-top:24px;padding-top:14px;border-top:1px solid var(--line);'
             'display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px;">'
             f'<div>{prev_link}</div>'
-            '<div><a href="articles.html">返回专栏列表</a> · <a href="./">查看实时促销雷达</a></div>'
+            '<div><a href="articles.html">返回专栏列表</a> · <a href="/">查看实时促销雷达</a></div>'
             f'<div>{next_link}</div>'
             '</div>'
         )
+        related_html = articles.render_related_articles(art, article_items, limit=4)
+        art_url = f"{config.SITE_URL}/{art.href}" if config.SITE_URL else f"/{art.href}"
+        art_ld = _json_for_script([
+            {
+                "@context": "https://schema.org",
+                "@type": "Article",
+                "headline": art.title,
+                "description": art.summary or art.title,
+                "datePublished": art.date,
+                "articleSection": art.category,
+                "mainEntityOfPage": art_url,
+                "author": {"@type": "Organization", "name": config.SITE_TITLE},
+                "publisher": {"@type": "Organization", "name": config.SITE_TITLE},
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "首页", "item": home_url},
+                    {"@type": "ListItem", "position": 2, "name": "行情专栏",
+                     "item": f"{config.SITE_URL}/articles.html" if config.SITE_URL else "/articles.html"},
+                    {"@type": "ListItem", "position": 3, "name": art.title, "item": art_url},
+                ],
+            },
+        ])
         art_body = (
             f'<div class="muted" style="font-size:12.5px;margin-bottom:6px;">'
             f'<a href="articles.html">行情专栏</a> / {html.escape(art.category)} · 发布于 {html.escape(art.date)}</div>'
             f'<h1>{html.escape(art.title)}</h1>'
             f'<p class="muted">{html.escape(art.summary)}</p>'
             f'{art.body_html}'
+            f'{related_html}'
             f'{nav_footer}'
         )
         art_path = os.path.join(out_dir, art.href)
@@ -1014,6 +1116,8 @@ def build_site(payload: dict, out_dir=None, verbose: bool = True) -> str:
                 art.summary or art.title,
                 art_body,
                 extra_head,
+                og_type="article",
+                json_ld=art_ld,
             ))
 
     # 部署辅助文件
@@ -1103,10 +1207,10 @@ def _copy_icons(out_dir: str, verbose: bool = True) -> None:
         "name": name,
         "short_name": short,
         "icons": icons,
-        "theme_color": "#75ADFB",
+        "theme_color": "#0f766e",
         "background_color": "#ffffff",
         "display": "standalone",
-        "start_url": "./",
+        "start_url": "/",
     }
     with open(os.path.join(out_dir, "manifest.webmanifest"), "w",
               encoding="utf-8") as f:

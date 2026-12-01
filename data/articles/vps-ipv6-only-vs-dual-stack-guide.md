@@ -38,3 +38,4 @@ summary: 解析年付 1 到 6 美元的 IPv6-only 与 NAT IPv4 套餐适用边�
 - **需要直接运行标准端口的私有服务**：例如自建邮件服务器（SMTP 25 端口几乎不可能在 NAT 上开放）、或需要固定独立 IPv4 白名单对接第三方支付/企业接口的业务。
 - **本地网络尚未支持 IPv6 的开发者**：如果你的日常办公宽带没有分配 IPv6 地址，SSH 直连纯 IPv6 VPS 会非常麻烦，只能通过商家控制台 VNC 或经过一台双栈跳板机中转。
 - **主力生产数据库**：对于需要高稳定性和复杂内网组网的生产项目，依然建议选择预算在[15 美元以内年付精选指南](article-under-15-usd-annual-vps-selection.html)中的标准独立双栈 KVM 机型。
+- **需要了解共享 IPv4 端口映射机制**：如果你购买的是带 NAT IPv4 的混合型低价机，建议继续阅读[NAT IPv4 与独立 IPv4 VPS 建站及端口转发避坑指南](article-nat-ipv4-vs-dedicated-ipv4-vps-port-forwarding-guide.html)、[优化线路深度解析](guide-routes.html)，或在[实时促销雷达](./)筛选最新特价节点。

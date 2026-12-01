@@ -511,3 +511,57 @@ def test_articles_section_rendered_and_in_sitemap(tmp_path, monkeypatch):
     sitemap = (out_dir / "sitemap.xml").read_text(encoding="utf-8")
     assert "articles.html" in sitemap
     assert "article-sample-watch.html" in sitemap
+
+
+def test_articles_markdown_links_and_fenced_code_blocks():
+    """相对首页链接 ./ 与 / 均应渲染为 <a>，围栏代码块应转为 <pre><code>。"""
+    from letdeals import articles
+
+    md = (
+        "查看[雷达](./)与[首页](/)。\n\n"
+        "```bash\n"
+        "curl -4 ifconfig.me && echo \"<ok>\"\n"
+        "```\n"
+    )
+    rendered = articles.md_to_html(md)
+    assert '<a href="/">雷达</a>' in rendered
+    assert '<a href="/">首页</a>' in rendered
+    assert "[雷达](./)" not in rendered
+    assert "<pre><code>curl -4 ifconfig.me &amp;&amp; echo &quot;&lt;ok&gt;&quot;</code></pre>" in rendered
+
+
+def test_article_and_guide_seo_metadata_and_crosslinks(tmp_path, monkeypatch):
+    """文章页、指南页与 sitemap 需具备完整 canonical、OG、JSON-LD 与站内互链。"""
+    art_dir = tmp_path / "articles"
+    art_dir.mkdir()
+    for idx, (slug, cat, dt) in enumerate([
+        ("alpha-guide", "实操指南", "2026-12-01"),
+        ("beta-watch", "行情观察", "2026-12-02"),
+    ]):
+        (art_dir / f"{slug}.md").write_text(
+            f"---\nslug: {slug}\ntitle: 文章 {idx}\ndate: {dt}\n"
+            f"category: {cat}\nsummary: 摘要 {idx}\n---\n\n正文 [雷达](./)。\n",
+            encoding="utf-8",
+        )
+    monkeypatch.setattr(config, "ARTICLES_DIR", art_dir)
+    monkeypatch.setattr(config, "SITE_URL", "https://deals.example.com")
+    out_dir = tmp_path / "site"
+    render.build_site(_sample_payload(), str(out_dir), verbose=False)
+
+    art_html = (out_dir / "article-beta-watch.html").read_text(encoding="utf-8")
+    assert '<link rel="canonical" href="https://deals.example.com/article-beta-watch.html">' in art_html
+    assert '<meta property="og:type" content="article">' in art_html
+    assert 'application/ld+json' in art_html
+    assert '"@type":"Article"' in art_html
+    assert '"@type":"BreadcrumbList"' in art_html
+    assert "延伸阅读与相关推荐" in art_html
+    assert "article-alpha-guide.html" in art_html
+    assert 'href="/"' in art_html
+    assert "[雷达](./)" not in art_html
+
+    routes_html = (out_dir / "guide-routes.html").read_text(encoding="utf-8")
+    assert "article-" in routes_html
+
+    sitemap = (out_dir / "sitemap.xml").read_text(encoding="utf-8")
+    assert "index.html" not in sitemap
+    assert "https://deals.example.com/article-beta-watch.html" in sitemap

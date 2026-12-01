@@ -32,4 +32,11 @@ summary: 特价 VPS 通常不提供免费快照与高可用 SLA。本文整理�
 4. **本地 Hosts 灰度验证**：在自己电脑的 `hosts` 文件中把域名临时指向新机器 IP，打开浏览器确认页面、登录态、图片资源与接口全部正常。
 5. **切换正式解析并观察**：确认无误后在 DNS 面板将 A/AAAA 记录改为新机器 IP，观察旧机器访问日志归零后即可安全下线或退订旧机器。
 
-做好这套标准化备份与迁移流程，你就不再被单一 VPS 商家绑定，每年黑五都可以从容挑选性价比最高的新节点。
+```bash
+# 示例：Restic 增量备份至 Cloudflare R2 并保留最近 7 天 / 4 周快照
+export RESTIC_REPOSITORY="s3:https://<account_id>.r2.cloudflarestorage.com/<bucket>"
+restic backup /etc/nginx /var/www /opt/backups/db.sql.gz
+restic forget --keep-daily 7 --keep-weekly 4 --prune
+```
+
+做好这套标准化备份与迁移流程，你就不再被单一 VPS 商家绑定，每年黑五都可以从容挑选性价比最高的新节点。选机与续费注意事项可结合[黑五续费与退款避坑指南](article-black-friday-vps-renewal-and-refund-pitfalls.html)、[选购 FAQ](faq.html)及[实时促销雷达](./)一起参考。

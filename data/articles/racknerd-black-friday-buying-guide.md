@@ -39,4 +39,4 @@ summary: 全面拆解 RackNerd 的产品线、多机房网络表现、循环折�
 - **适合**：个人技术博客、轻量级 Web 工具站、自动化监控脚本、定时爬虫、学习 Linux 与 Docker 运维的入门机器。
 - **不适合**：对晚高峰国内三网零丢包有严苛要求的生产业务、大型高并发数据库、重度 CPU 计算任务。
 
-想查看 RackNerd 当前是否正在进行黑五或节日促销，可直接在[实时促销雷达](./)顶部搜索框输入 `RackNerd` 筛选最新在售套餐。
+想查看 RackNerd 当前是否正在进行黑五或节日促销，可直接在[实时促销雷达](./)顶部搜索框输入 `RackNerd` 筛选最新在售套餐。下单前也可对照[CloudCone 按小时与年付选型攻略](article-cloudcone-hourly-vs-annual-vps-guide.html)、[15 美元以下年付 VPS 选购指南](article-under-15-usd-annual-vps-selection.html)、[选购常见问答 FAQ](faq.html)与[新购 VPS 验收测速指南](guide-benchmark.html)做综合评估。
