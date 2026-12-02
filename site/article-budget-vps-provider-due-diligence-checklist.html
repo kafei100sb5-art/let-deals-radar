@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>低价 VPS 商家尽职调查清单：下单前必查的 ASN、Looking Glass 与 ToS 避坑指标 - Share600 VPS 促销雷达</title>
+<meta name="description" content="年付 10 到 30 美元的特价 VPS 商家良莠不齐。本文总结了一套可落地的下单前尽职调查 SOP，涵盖 ASN 归属核验、Looking Glass 路由实测、域名与 WHMCS 账单检查及 ToS 隐形限制排查。">
+<link rel="canonical" href="https://share600.de5.net/article-budget-vps-provider-due-diligence-checklist.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="低价 VPS 商家尽职调查清单：下单前必查的 ASN、Looking Glass 与 ToS 避坑指标">
+<meta property="og:description" content="年付 10 到 30 美元的特价 VPS 商家良莠不齐。本文总结了一套可落地的下单前尽职调查 SOP，涵盖 ASN 归属核验、Looking Glass 路由实测、域名与 WHMCS 账单检查及 ToS 隐形限制排查。">
+<meta property="og:url" content="https://share600.de5.net/article-budget-vps-provider-due-diligence-checklist.html">
+<meta property="og:site_name" content="Share600 VPS 促销雷达">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"低价 VPS 商家尽职调查清单：下单前必查的 ASN、Looking Glass 与 ToS 避坑指标","description":"年付 10 到 30 美元的特价 VPS 商家良莠不齐。本文总结了一套可落地的下单前尽职调查 SOP，涵盖 ASN 归属核验、Looking Glass 路由实测、域名与 WHMCS 账单检查及 ToS 隐形限制排查。","datePublished":"2026-12-03","articleSection":"选购指南","mainEntityOfPage":"https://share600.de5.net/article-budget-vps-provider-due-diligence-checklist.html","author":{"@type":"Organization","name":"Share600 VPS 促销雷达"},"publisher":{"@type":"Organization","name":"Share600 VPS 促销雷达"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://share600.de5.net/"},{"@type":"ListItem","position":2,"name":"行情专栏","item":"https://share600.de5.net/articles.html"},{"@type":"ListItem","position":3,"name":"低价 VPS 商家尽职调查清单：下单前必查的 ASN、Looking Glass 与 ToS 避坑指标","item":"https://share600.de5.net/article-budget-vps-provider-due-diligence-checklist.html"}]}]</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5648933646390936" crossorigin="anonymous"></script>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f766e">
+<style>
+:root{--bg:#f6f8f8;--card:#fff;--ink:#16181d;--muted:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1214;--card:#171c1f;--ink:#e8eaed;--muted:#9aa0a6;--line:#272d33;--accent:#2dd4bf}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:28px 18px 64px}
+.subnav{font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.9}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 26px;margin-top:14px}
+h1{margin:0 0 8px;font-size:22px;line-height:1.35}
+h2{margin:22px 0 8px;font-size:16px}
+h3{margin:16px 0 6px;font-size:14.5px}
+p,li{color:var(--ink);margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+th{background:rgba(15,118,110,.08)}
+code{background:rgba(127,127,127,.14);padding:1px 5px;border-radius:4px;font-size:12.5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:rgba(127,127,127,.1);border:1px solid var(--line);border-radius:8px;padding:12px 14px;overflow-x:auto;margin:12px 0;line-height:1.55}
+pre code{background:none;padding:0;font-size:12.5px}
+.note{background:rgba(15,118,110,.06);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:10px 14px;margin:12px 0;color:var(--ink)}
+.tag{display:inline-block;background:rgba(127,127,127,.14);border-radius:5px;padding:1px 7px;font-size:12px}
+.related{margin-top:24px;padding-top:14px;border-top:1px solid var(--line)}
+.related h2{margin-top:0;font-size:15px}
+.muted{color:var(--muted);font-size:13px}
+footer{margin-top:24px;color:var(--muted);font-size:12px;line-height:1.8}
+</style>
+</head>
+<body>
+<nav aria-label="Share600 站群导航" style="background:#0f172a;color:#cbd5e1;border-bottom:1px solid #1e293b;font-size:12.5px;">
+  <div style="max-width:1180px;margin:0 auto;padding:7px 16px;display:flex;align-items:center;gap:10px;overflow-x:auto;white-space:nowrap;">
+    <span style="font-weight:600;color:#94a3b8;font-size:12px;flex-shrink:0;">Share600 工具矩阵</span>
+    <a href="https://100xx.xx.kg/" target="_blank" rel="noopener" style="color:#e2e8f0;text-decoration:none;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.08);">🛠️ 开源资源站</a>
+    <a href="https://share600.de5.net/" style="color:#fff;font-weight:600;text-decoration:none;padding:3px 10px;border-radius:999px;background:#2563eb;">🖥️ VPS 促销雷达</a>
+    <a href="https://freebie.share600.de5.net/" target="_blank" rel="noopener" style="color:#e2e8f0;text-decoration:none;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.08);">🎁 福利资源雷达</a>
+    <a href="https://sms.share600.de5.net/" target="_blank" rel="noopener" style="color:#e2e8f0;text-decoration:none;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.08);">📱 SMS 接码比价</a>
+  </div>
+</nav>
+<div class="wrap">
+  <div class="subnav"><a href="/">实时促销雷达</a> · <a href="articles.html">行情专栏</a> · <a href="about.html">关于本站</a> · <a href="faq.html">选购 FAQ</a> · <a href="guide-routes.html">优化线路指南</a> · <a href="guide-benchmark.html">验收与测速</a> · <a href="privacy.html">隐私政策</a></div>
+  <article class="card">
+    <div class="muted" style="font-size:12.5px;margin-bottom:6px;"><a href="articles.html">行情专栏</a> / 选购指南 · 发布于 2026-12-03</div><h1>低价 VPS 商家尽职调查清单：下单前必查的 ASN、Looking Glass 与 ToS 避坑指标</h1><p class="muted">年付 10 到 30 美元的特价 VPS 商家良莠不齐。本文总结了一套可落地的下单前尽职调查 SOP，涵盖 ASN 归属核验、Looking Glass 路由实测、域名与 WHMCS 账单检查及 ToS 隐形限制排查。</p><p>在 LowEndTalk 与 LowEndBox 上，每年黑五与十二月都会涌现大量新面孔或超低价特惠商家。$10/年甚至 €5/年的价格固然诱人，但低价区同样是「超售跑路」「IP 被墙」「无故删鸡」的高发地带。与其买完之后再后悔，不如在付款前花 5 分钟按以下清单做一次系统性尽职调查。</p>
+<h2>一、 核验商家 ASN 与上游网络归属</h2>
+<p>正规或具备一定规模的商家，通常拥有自己的 <b>ASN（自治系统号）</b> 或明确租用知名上游机房（如 Voxility、Path、GCore、Cogent、Arelion、Hurricane Electric）的独立网段：</p>
+<ol><li><b>查询商家 ASN</b>：在帖子或官网找到测试 IP 后，通过 <code>bgp.he.net</code> 或 <code>ipinfo.io</code> 查询该 IP 所属的 ASN 名称与注册时间。</li><li><b>识别「二手转售商」与「自有设施」</b>：如果商家宣传自建机房，但 ASN 归属却是某家大型分销母鸡商（例如纯转售 SolusVM/Virtualizor 面板的小代理），说明其对底层硬件与网络波动的控制力较弱，售后工单往往需要层层转交上游。</li><li><b>检查 IP 广播历史与干净度</b>：部分极低价商家的 IPv4 段长期被用于群发邮件或暴力扫描，导致刚开机就无法访问 Cloudflare、Google 或常见 API。若测试 IP 在黑名单库中记录过多，建站与正常业务都会受阻。</li></ol>
+<blockquote class="note">实操提示：对于依赖低延迟回国的业务，仅看「洛杉矶」「香港」等机房地名远远不够，务必结合<a href="guide-routes.html">VPS 线路与机房选择指南</a>核对回程是否走普通绕路线路。</blockquote>
+<h2>二、 必须用 Looking Glass 实测的三项指标</h2>
+<p>几乎所有靠谱的 LET/LEB 商家都会在促销帖附上 <b>Looking Glass（LG）</b> 测试页面或测试 IP。下单前至少确认以下三点：</p>
+<ul><li><b>ICMP 丢包与抖动</b>：从本地与目标用户所在区域同时 <code>ping</code> 测试 IP 30 次以上。如果空闲时段丢包率就超过 2% 或延迟抖动剧烈（如 160ms 跳到 350ms），高峰期基本不可用。</li><li><b>MTR 回程路由</b>：在 Looking Glass 页面输入你的本地 IP 或国内骨干网测试点执行 <code>mtr</code>，重点观察最后三跳到境内出口是否出现明显拥堵。</li><li><b>测速文件真实吞吐</b>：下载 LG 提供的 <code>100MB</code> 或 <code>1GB</code> 测试文件，观察单线程与多线程速率差异，判断是否存在严重的端口限速。</li></ul>
+<p>机器交付后，建议立即对照<a href="guide-benchmark.html">新购 VPS 验收测速指南</a>完成 CPU Steal、4K 随机读写与实际带宽复测。</p>
+<h2>三、 检查域名年龄、注册信息与历史口碑</h2>
+<p>在把重要数据或多年期预付款交给一家新商家前，可以通过三个公开维度快速评估跑路风险：</p>
+<table><thead><tr><th>核验维度</th><th>健康信号</th><th>高风险预警信号</th></tr></thead><tbody><tr><td>域名注册时长</td><td>注册 2 年以上，WHOIS 信息稳定</td><td>注册不到 3 个月且直接推出 3 年付超低价套餐</td></tr><tr><td>论坛历史记录</td><td>在 LET 有多轮历史促销帖，且能看到商家正面处理售后工单</td><td>新注册小号发帖，对用户质疑节点/超售问题避而不答或删评</td></tr><tr><td>支付方式支持</td><td>支持 PayPal（含买家争议保护）或正规信用卡通道</td><td>仅支持不可逆的加密货币转账，且无任何公开退款承诺</td></tr></tbody></table>
+<p>如果你看到极低价的 <b>2 年付 / 3 年付</b> 套餐，务必保持警惕——现金流紧张的小厂最常通过多年预付来短期回笼资金。对新面孔商家，第一年尽量选择<b>月付、季付或不超过 $15 的年付</b>试水（可参考<a href="article-under-15-usd-annual-vps-selection.html">15 美元以下年付建站 VPS 选购指南</a>）。</p>
+<h2>四、 精读 ToS（服务条款）与账单周期陷阱</h2>
+<p>很多纠纷并非商家恶意跑路，而是用户没看清 ToS 中的硬性限制：</p>
+<ol><li><b>CPU 长期占用上限（Fair Use / CPU Abuse）</b>：共享 vCPU 套餐通常允许短时突发，但如果连续几小时跑满 100% CPU（如编译大型项目、视频转码或持续压测），部分商家会直接限频甚至停机。</li><li><b>流量超额策略</b>：确认流量用完后是「限速至 10Mbps」还是「直接停机」或「按 GB 自动扣费」。</li><li><b>续费价格与自动扣款</b>：仔细区分 <code>Recurring</code>（循环同价）与仅首年折扣，避免第二年账单暴涨 3 倍以上。详细条款拆解可阅读<a href="article-black-friday-vps-renewal-and-refund-pitfalls.html">黑五 VPS 续费与退款避坑指南</a>。</li><li><b>退款窗口与工单时效</b>：注意部分特价促销帖会在顶部标明 <code>No Refunds on Promotional Plans</code>（特价款不退款），这类套餐一旦开机即不支持退回原支付渠道。</li></ol>
+<h2>五、 永不把鸡蛋放在同一个篮子里</h2>
+<p>即使通过了上述全部检查，低价 VPS 本质上依然属于「无 SLA 赔付保障的高性价比基础设施」。在<a href="/">实时促销雷达</a>挑选到合适机型并上线后，请务必落实<a href="article-low-cost-vps-backup-and-migration-sop.html">低成本 VPS 备份与迁移 SOP</a>：将数据库与配置文件每日增量备份至对象存储，确保任何单节点故障都能在 15 分钟内完成异地恢复。更多平台规则与术语说明，也可随时查阅<a href="faq.html">常见问题 FAQ</a>。</p><section class="related" aria-label="延伸阅读与相关文章"><h2>延伸阅读与相关推荐</h2><ul><li><a href="article-epyc-vs-ryzen-vs-xeon-e5-vps-workload-guide.html">EPYC、Ryzen 9 9950X 与 Xeon E5 怎么选？按真实业务负载匹配 VPS 处理器</a> <span class="muted">(选购指南 · 2026-11-27)</span></li><li><a href="article-under-15-usd-annual-vps-selection.html">15 美元以下年付建站 VPS 怎么选不踩坑？从虚拟化、内存到续费陷阱全解析</a> <span class="muted">(选购指南 · 2026-11-22)</span></li><li><a href="article-2026-12-03-cyber-week-vps-inventory-shift-and-december-deals.html">2026-12-03 低价 VPS 市场观察：网一收官与十二月新促销接棒，104 条全量库存与性价比区间分析</a> <span class="muted">(行情观察 · 2026-12-03)</span></li><li><a href="article-nat-ipv4-vs-dedicated-ipv4-vps-port-forwarding-guide.html">NAT IPv4 与独立 IPv4 VPS 深度对比：端口转发、Cloudflare 建站与避坑实战指南</a> <span class="muted">(网络实战 · 2026-12-02)</span></li></ul></section><div style="margin-top:24px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px;"><div><a href="article-2026-12-03-cyber-week-vps-inventory-shift-and-december-deals.html">&larr; 2026-12-03 低价 VPS 市场观察：网一收官与十二月新促销接棒，104 条全量库存与性价比区间分析</a></div><div><a href="articles.html">返回专栏列表</a> · <a href="/">查看实时促销雷达</a></div><div></div></div>
+  </article>
+  <footer>
+    <div><a href="/">实时促销雷达</a> · <a href="articles.html">行情专栏</a> · <a href="about.html">关于本站</a> · <a href="faq.html">选购 FAQ</a> · <a href="guide-routes.html">优化线路指南</a> · <a href="guide-benchmark.html">验收与测速</a> · <a href="privacy.html">隐私政策</a></div>
+    <div>© 2026 share600.de5.net · 独立 VPS 优惠监测与信息整理</div>
+  </footer>
+</div>
+</body>
+</html>
