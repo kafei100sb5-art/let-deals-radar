@@ -1,11 +1,11 @@
 | 来源 | 厂商 | 活动性质 | 力度 | 配置/CPU | 旗舰价 | 状态 | 置信度 |
 |---|---|---|---|---|---|---|---|
-| LET | SmokyHosts | 周年庆 | — | — | $11.11/年 | 待确认 | 0.17 |
 | LET | DeluxHost | 黑五 | — | — | €5/年 | 待确认 | 0.17 |
-| LET | Servitro | 节日促销 | — | — | $12/年 | 待确认 | 0.17 |
 | LET | Trivox | 常规帖 | — | 1C | €24.99/年 | 待确认 | 0.33 |
-| LET | Antihost | 黑五 | — | Ryzen 9 9950X3D | $29/年 | 待确认 | 0.33 |
 | LET | PureVoltage | 黑五 | double bandwidth | — | $75/年 | 待确认 | 0.33 |
+| LET | Servitro | 节日促销 | — | — | $12/年 | 待确认 | 0.17 |
+| LET | SmokyHosts | 周年庆 | — | — | $11.11/年 | 待确认 | 0.17 |
+| LET | Antihost | 黑五 | — | Ryzen 9 9950X3D | $29/年 | 待确认 | 0.33 |
 | LET | DediByteLLC | 常规促销 | — | — | $2.99/月 | 待确认 | 0.17 |
 | LET | CometVPS Black Friday 2026 | 黑五 | — | — | $12.99/年 | 待确认 | 0.17 |
 | LET | GenixNode | 常规帖 | — | 4G | $2.99/月 | 待确认 | 0.33 |
@@ -74,9 +74,9 @@
 | LEB | starrydns.com | 黑五 | 码 LEB2026BF | 512G/60G / EPYC 7313 | $20/年 | 待确认 | 0.83 |
 | LET | DediRock | 黑五 | — | — | — | 在售 | 0.00 |
 | LET | dustinc | 黑五 | — | — | — | 待确认 | 0.00 |
-| LET | berohost | 周年庆 | — | — | — | 在售 | 0.00 |
 | LET | fiberstate | 黑五 | double bandwidth | — | — | 待确认 | 0.17 |
 | LET | SIZZLING HOT: SMARTHOST | 常规促销 | — | — | — | 待确认 | 0.00 |
+| LET | berohost | 周年庆 | — | — | — | 在售 | 0.00 |
 | LET | Gatewaysentry DDoS Mitigation | 常规帖 | — | — | — | 待确认 | 0.00 |
 | LET | DartNode Black Friday 2026 | 黑五 | — | — | — | 待确认 | 0.00 |
 | LET | Spaceyard by CloudBlast | 上新/回归 | 码 READ | — | — | 待确认 | 0.17 |
