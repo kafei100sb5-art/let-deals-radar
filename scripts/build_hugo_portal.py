@@ -81,6 +81,16 @@ def preserve_deals_page() -> None:
         content = idx.read_text(encoding="utf-8", errors="ignore")
         # 仅当 index.html 是原 python -m letdeals 优惠表时才转存，避免二次覆盖
         if "data/deals.json" in content or "letdeals" in content or "deals-table" in content:
+            base = os.getenv("LDR_SITE_URL", "https://share600.de5.net").strip().rstrip("/") or "https://share600.de5.net"
+            deals_url = f"{base}/article-deals-radar.html"
+            content = content.replace(
+                f'<link rel="canonical" href="{base}/">',
+                f'<link rel="canonical" href="{deals_url}">',
+            )
+            content = content.replace(
+                f'<meta property="og:url" content="{base}/">',
+                f'<meta property="og:url" content="{deals_url}">',
+            )
             deals_page.write_text(content, encoding="utf-8")
 
 
@@ -91,6 +101,10 @@ def find_hugo() -> str:
     winget_hugo = Path.home() / "AppData" / "Local" / "Microsoft" / "WinGet" / "Links" / "hugo.exe"
     if winget_hugo.exists():
         return str(winget_hugo)
+    pkg_dir = Path.home() / "AppData" / "Local" / "Microsoft" / "WinGet" / "Packages"
+    if pkg_dir.exists():
+        for exe in pkg_dir.glob("Hugo.Hugo.Extended*/hugo.exe"):
+            return str(exe)
     raise FileNotFoundError("未找到 hugo 可执行文件")
 
 
