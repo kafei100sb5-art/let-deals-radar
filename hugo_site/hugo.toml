@@ -1,0 +1,77 @@
+baseURL = "https://share600.de5.net/"
+languageCode = "zh-cn"
+title = "Share600 VPS 评测与市场观察"
+theme = "PaperMod"
+uglyURLs = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[pagination]
+  pagerSize = 50
+
+[permalinks]
+  posts = "/article-:slug/"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false
+
+[params]
+  env = "production"
+  description = "独立 VPS 深度评测、线路实测科普、避坑指南与每日促销市场观察。"
+  author = "Share600 Editorial"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+
+  [params.assets]
+    disableFingerprinting = true
+    favicon = "/favicon.ico"
+    apple_touch_icon = "/apple-touch-icon.png"
+    favicon16x16 = "/icon-192.png"
+    favicon32x32 = "/icon-192.png"
+
+  [params.homeInfoParams]
+    Title = "Share600 VPS 深度评测与市场观察"
+    Content = """聚焦海外高性价比 VPS 实测、回国线路科普（CN2 GIA / AS9929 / CMI）、商家风控避坑与每日促销市场观察。
+
+**核心栏目入口**：[实时优惠雷达表](/article-deals-radar.html) · [全部文章归档](/articles.html) · [常见线路科普](/guide-routes.html) · [新机验收 SOP](/guide-benchmark.html) · [常见问题 FAQ](/faq.html)"""
+
+  [params.footer]
+    text = "独立 VPS 评测与信息整理"
+
+[[menu.main]]
+  identifier = "home"
+  name = "首页"
+  url = "/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "articles"
+  name = "文章归档"
+  url = "/articles.html"
+  weight = 20
+
+[[menu.main]]
+  identifier = "deals"
+  name = "实时优惠表"
+  url = "/article-deals-radar.html"
+  weight = 30
+
+[[menu.main]]
+  identifier = "routes"
+  name = "线路科普"
+  url = "/guide-routes.html"
+  weight = 40
+
+[[menu.main]]
+  identifier = "about"
+  name = "关于"
+  url = "/about.html"
+  weight = 50

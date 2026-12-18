@@ -51,6 +51,12 @@ jobs:
       - name: Run tests
         run: python -m pytest tests -q
 
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: 'latest'
+          extended: true
+
       - name: Fetch, extract and build site
         env:
           # 站点与域名配置（在仓库 Settings → Variables 中设置）
@@ -65,7 +71,9 @@ jobs:
           WITH_REPLIES: ${{ github.event.inputs.with_replies || '1' }}
           RECENT_DAYS: ${{ github.event.inputs.recent_days || '90' }}
           PYTHON: python
-        run: bash deploy/run_pipeline.sh
+        run: |
+          bash deploy/run_pipeline.sh
+          python scripts/build_hugo_portal.py
 
       - name: Verify output is non-empty
         # 安全网：抓取失败或全部被过滤时，拒绝提交，保留上次线上数据
