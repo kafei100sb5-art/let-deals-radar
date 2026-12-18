@@ -70,7 +70,7 @@ def sync_articles() -> list[str]:
             "---",
             "",
         ]
-        (HUGO_POSTS / src.name).write_text("\n".join(fm) + body, encoding="utf-8")
+        (HUGO_POSTS / src.name).write_text("\n".join(fm) + body, encoding="utf-8", newline="\n")
     return slugs
 
 

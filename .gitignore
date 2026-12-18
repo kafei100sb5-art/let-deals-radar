@@ -35,6 +35,7 @@ deploy_key
 *.swo
 .DS_Store
 Thumbs.db
+hugo_site/.hugo_build.lock
 
 # 注意：site/ 与 data/deals.json **需要提交** ——
 # GitHub Actions 会把更新结果提交回仓库，用于 Pages 发布与版本追溯。
