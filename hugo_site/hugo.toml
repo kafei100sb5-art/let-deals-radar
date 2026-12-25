@@ -1,5 +1,5 @@
 baseURL = "https://share600.de5.net/"
-languageCode = "zh-cn"
+locale = "zh-cn"
 title = "Share600 VPS 评测与市场观察"
 theme = "PaperMod"
 uglyURLs = true
