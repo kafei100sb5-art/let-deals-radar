@@ -1,10 +1,10 @@
 | 来源 | 厂商 | 活动性质 | 力度 | 配置/CPU | 旗舰价 | 状态 | 置信度 |
 |---|---|---|---|---|---|---|---|
-| LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 待确认 | 0.67 |
 | LET | Epiture | 节日促销 | — | — | $20/年 | 待确认 | 0.17 |
-| LET | Servitro | 节日促销 | — | — | $12/年 | 待确认 | 0.17 |
-| LET | ST-Hosting | 常规帖 | 循环/永久 | 8G/50GNVMe | €49/年 | 待确认 | 0.67 |
 | LET | yongsiklee | 常规促销 | 最高 47% off | — | $6/季 | 待确认 | 0.33 |
+| LET | Servitro | 节日促销 | — | — | $12/年 | 待确认 | 0.17 |
+| LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 待确认 | 0.67 |
+| LET | ST-Hosting | 常规帖 | 循环/永久 | 8G/50GNVMe | €49/年 | 待确认 | 0.67 |
 | LET | servury | 黑五 | 最高 30% off | — | $4.99/月 | 待确认(较旧) | 0.33 |
 | LET | PureVoltage | 黑五 | double bandwidth | — | $75/年 | 待确认 | 0.33 |
 | LET | SmokyHosts | 周年庆 | — | — | $11.11/年 | 待确认 | 0.17 |
@@ -62,8 +62,8 @@
 | LEB | DediRock | 黑五 | — | 1C/2G/30GSSD | $12.88/年 | 待确认 | 0.67 |
 | LEB | Great | 常规帖 | — | 512G/500G | $20/年 | 待确认 | 0.50 |
 | LET | dustinc | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
-| LET | SmokyHosts | 节日促销 | double ram | — | — | 待确认 | 0.17 |
 | LET | naranjatech | 节日促销 | — | — | — | 待确认 | 0.00 |
+| LET | SmokyHosts | 节日促销 | double ram | — | — | 待确认 | 0.17 |
 | LET | Zenlayer | 节日促销 | — | — | — | 待确认 | 0.00 |
 | LET | Spaceyard by CloudBlast | 上新/回归 | 码 READ | — | — | 待确认 | 0.17 |
 | LET | NameBig | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
