@@ -1,5 +1,6 @@
 | 来源 | 厂商 | 活动性质 | 力度 | 配置/CPU | 旗舰价 | 状态 | 置信度 |
 |---|---|---|---|---|---|---|---|
+| LET | EnderHost | 黑五 | 循环/永久 · 最高 2% off | — | $29.38/年 | 待确认 | 0.33 |
 | LET | Gullo's Hosting | 上新/回归 | — | — | $0.99/年 | 待确认 | 0.17 |
 | LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 在售 | 0.67 |
 | LET | Infrawire | 常规帖 | 循环/永久 · 最高 15% off · 码 LOWENDTALK | — | $9.07/月 | 待确认 | 0.33 |
@@ -28,7 +29,6 @@
 | LET | Servitro | 常规促销 | — | 1C/1G/10GSSD | $12/年 | 待确认(较旧) | 0.67 |
 | LET | NetDynamics24 | 常规帖 | — | — | $42/月 | 在售 | 0.17 |
 | LET | Trivox | 常规帖 | — | 1C | €24.99/年 | 待确认 | 0.33 |
-| LET | EnderHost | 黑五 | 循环/永久 · 最高 2% off | — | $29.38/年 | 待确认 | 0.33 |
 | LET | Antihost | 常规促销 | 循环/永久 · 最高 30% off | — | $23.88/年 | 待确认 | 0.33 |
 | LET | SmokyHosts | 周年庆 | — | — | $11.11/年 | 待确认 | 0.17 |
 | LET | D4Networks | 黑五 | — | 1C/2G/40GNVMe | — | 待确认 | 0.50 |
@@ -65,8 +65,8 @@
 | LEB | ServerHost’s OpenClaw VPS Lineup in Now  | 上新/回归 | — | 16G | $49.99/年 | 待确认 | 0.33 |
 | LEB | DediRock | 黑五 | — | 1C/2G/30GSSD | $12.88/年 | 待确认 | 0.67 |
 | LEB | Great | 常规帖 | — | 512G/500G | $20/年 | 待确认 | 0.50 |
-| LET | Ian_Dot_Tech | 黑五 | — | — | — | 疑似售罄 | 0.00 |
 | LET | dustinc | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
+| LET | Ian_Dot_Tech | 黑五 | — | — | — | 疑似售罄 | 0.00 |
 | LET | DartNode Black Friday 2026 | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
 | LET | serverpoint | 常规帖 | — | — | — | 待确认(较旧) | 0.00 |
 | LET | NameCrane | 黑五 | 循环/永久 | — | — | 待确认 | 0.17 |
