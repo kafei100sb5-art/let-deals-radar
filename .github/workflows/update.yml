@@ -76,14 +76,21 @@ jobs:
           python scripts/build_hugo_portal.py
 
       - name: Verify output is non-empty
-        # 安全网：抓取失败或全部被过滤时，拒绝提交，保留上次线上数据
+        # 安全网：抓取失败、核心源 (let) 归零或总数骤降时，拒绝提交，保留上次线上数据
         run: |
-          COUNT=$(python -c "import json;print(json.load(open('data/deals.json'))['count'])")
-          echo "记录数: $COUNT"
-          if [ "$COUNT" -lt 1 ]; then
-            echo "::error::记录数为 0，拒绝提交（保留上次数据）"
-            exit 1
-          fi
+          python -c "
+          import json, sys
+          d = json.load(open('data/deals.json', encoding='utf-8'))
+          count = int(d.get('count', 0))
+          by_source = d.get('by_source') or {}
+          let_count = by_source.get('let')
+          if let_count is None:
+              let_count = sum(1 for r in d.get('records', []) if r.get('source') == 'let')
+          print(f'记录数: {count}, by_source: {by_source}, let: {let_count}')
+          if count < 20 or let_count < 1:
+              print('::error::数据异常（total < 20 或 let == 0），拒绝提交（保留上次数据）')
+              sys.exit(1)
+          "
 
       - name: Upload site artifact
         uses: actions/upload-artifact@v4
