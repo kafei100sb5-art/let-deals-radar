@@ -1,6 +1,6 @@
 {
   "source": "LowEndTalk Offers + LowEndBox",
-  "generated_at": "2026-12-30T05:26:48+00:00",
+  "generated_at": "2026-12-30T06:39:33+00:00",
   "count": 93,
   "by_source": {
     "let": 88,
@@ -8,6 +8,311 @@
   },
   "deduped": 1,
   "records": [
+    {
+      "thread_id": "225679",
+      "source": "let",
+      "provider": "KhanWebHost",
+      "title": "KhanWebHost | Christmas & New Year 2027: Mega Deals from $5/Year",
+      "url": "https://lowendtalk.com/discussion/225679/khanwebhost-christmas-new-year-2027-mega-deals-from-5-year",
+      "vendor_url": null,
+      "author": "AK_KWH",
+      "posted": "Tue, 29 Dec 2026 04:58:45 +0000",
+      "age_days": 1,
+      "age_status": "NEW",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 22,
+        "vendor_reply_count": 9,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-30T06:38:35+00:00"
+      },
+      "event_type": "holiday",
+      "discount": {
+        "strength": "循环/永久",
+        "percent_max": null,
+        "recurring": true,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 5.0,
+          "currency": "$",
+          "cycle": "year"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.33,
+      "score": 48,
+      "annual_eur": 4.6,
+      "forum_url": null
+    },
+    {
+      "thread_id": "225432",
+      "source": "let",
+      "provider": "Epiture",
+      "title": "Epiture | Korea KVM $20/Yr (First 10 $12) | Downstream BGP VPS $4.40/Mo | $300 Giveaway | AS401450",
+      "url": "https://lowendtalk.com/discussion/225432/epiture-korea-kvm-20-yr-first-10-12-downstream-bgp-vps-4-40-mo-300-giveaway-as401450",
+      "vendor_url": null,
+      "author": "justiceserv",
+      "posted": "Wed, 23 Dec 2026 10:11:26 +0000",
+      "age_days": 6,
+      "age_status": "NEW",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 50,
+        "vendor_reply_count": 2,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-30T06:38:37+00:00"
+      },
+      "event_type": "holiday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 20.0,
+          "currency": "$",
+          "cycle": "year"
+        },
+        {
+          "amount": 4.4,
+          "currency": "$",
+          "cycle": "month"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.17,
+      "score": 17,
+      "annual_eur": 18.4,
+      "forum_url": null
+    },
+    {
+      "thread_id": "223696",
+      "source": "let",
+      "provider": "servury",
+      "title": "[Black Friday Specials] Servury: No-KYC Encrypted VPS from $4.99/mo – 30% OFF + 10x GIVEAWAY!",
+      "url": "https://lowendtalk.com/discussion/223696/black-friday-specials-servury-no-kyc-encrypted-vps-from-4-99-mo-30-off-10x-giveaway",
+      "vendor_url": null,
+      "author": "servury",
+      "posted": "Sun, 22 Nov 2026 14:52:41 +0000",
+      "age_days": 37,
+      "age_status": "STALE",
+      "availability": "UNVERIFIED_STALE",
+      "replies": {
+        "reply_count": 53,
+        "vendor_reply_count": 0,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-30T06:38:38+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "最高 30% off",
+        "percent_max": 30,
+        "recurring": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 4.99,
+          "currency": "$",
+          "cycle": "month"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.33,
+      "score": 52,
+      "annual_eur": 55.09,
+      "forum_url": null
+    },
+    {
+      "thread_id": "225197",
+      "source": "let",
+      "provider": "yongsiklee",
+      "title": "[oidisk.com] Huge Year-End Sale, up to 47% off: 250 GB $6/qtr, 1 TB $10/qtr + free Max for first 100",
+      "url": "https://lowendtalk.com/discussion/225197/oidisk-com-huge-year-end-sale-up-to-47-off-250-gb-6-qtr-1-tb-10-qtr-free-max-for-first-100",
+      "vendor_url": null,
+      "author": "yongsiklee",
+      "posted": "Fri, 18 Dec 2026 15:04:14 +0000",
+      "age_days": 11,
+      "age_status": "ACTIVE",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 60,
+        "vendor_reply_count": 10,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-30T06:38:39+00:00"
+      },
+      "event_type": "sale",
+      "discount": {
+        "strength": "最高 47% off",
+        "percent_max": 47,
+        "recurring": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 6.0,
+          "currency": "$",
+          "cycle": "quarter"
+        },
+        {
+          "amount": 10.0,
+          "currency": "$",
+          "cycle": "quarter"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.33,
+      "score": 46,
+      "annual_eur": 22.08,
+      "forum_url": null
+    },
+    {
+      "thread_id": "223872",
+      "source": "let",
+      "provider": "CometVPS Black Friday 2026",
+      "title": "CometVPS Black Friday 2026 - KVM VPS from $12.99/YR | Dedicated Servers from $99.99/YR",
+      "url": "https://lowendtalk.com/discussion/223872/cometvps-black-friday-2026-kvm-vps-from-12-99-yr-dedicated-servers-from-99-99-yr",
+      "vendor_url": null,
+      "author": "Nexeon",
+      "posted": "Thu, 26 Nov 2026 02:09:49 +0000",
+      "age_days": 34,
+      "age_status": "STALE",
+      "availability": "UNVERIFIED_STALE",
+      "replies": {
+        "reply_count": 40,
+        "vendor_reply_count": 0,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-30T06:38:40+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 12.99,
+          "currency": "$",
+          "cycle": "year"
+        },
+        {
+          "amount": 99.99,
+          "currency": "$",
+          "cycle": "year"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.17,
+      "score": 27,
+      "annual_eur": 11.95,
+      "forum_url": null
+    },
     {
       "thread_id": "223853",
       "source": "let",
@@ -27,7 +332,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:44+00:00"
+        "fetched_at": "2026-12-30T06:38:42+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -78,190 +383,6 @@
       "forum_url": null
     },
     {
-      "thread_id": "225679",
-      "source": "let",
-      "provider": "KhanWebHost",
-      "title": "KhanWebHost | Christmas & New Year 2027: Mega Deals from $5/Year",
-      "url": "https://lowendtalk.com/discussion/225679/khanwebhost-christmas-new-year-2027-mega-deals-from-5-year",
-      "vendor_url": null,
-      "author": "AK_KWH",
-      "posted": "Tue, 29 Dec 2026 04:58:45 +0000",
-      "age_days": 1,
-      "age_status": "NEW",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 20,
-        "vendor_reply_count": 7,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:46+00:00"
-      },
-      "event_type": "holiday",
-      "discount": {
-        "strength": "循环/永久",
-        "percent_max": null,
-        "recurring": true,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 5.0,
-          "currency": "$",
-          "cycle": "year"
-        }
-      ],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.33,
-      "score": 48,
-      "annual_eur": 4.6,
-      "forum_url": null
-    },
-    {
-      "thread_id": "225197",
-      "source": "let",
-      "provider": "yongsiklee",
-      "title": "[oidisk.com] Huge Year-End Sale, up to 47% off: 250 GB $6/qtr, 1 TB $10/qtr + free Max for first 100",
-      "url": "https://lowendtalk.com/discussion/225197/oidisk-com-huge-year-end-sale-up-to-47-off-250-gb-6-qtr-1-tb-10-qtr-free-max-for-first-100",
-      "vendor_url": null,
-      "author": "yongsiklee",
-      "posted": "Fri, 18 Dec 2026 15:04:14 +0000",
-      "age_days": 11,
-      "age_status": "ACTIVE",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 59,
-        "vendor_reply_count": 10,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:48+00:00"
-      },
-      "event_type": "sale",
-      "discount": {
-        "strength": "最高 47% off",
-        "percent_max": 47,
-        "recurring": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 6.0,
-          "currency": "$",
-          "cycle": "quarter"
-        },
-        {
-          "amount": 10.0,
-          "currency": "$",
-          "cycle": "quarter"
-        }
-      ],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.33,
-      "score": 46,
-      "annual_eur": 22.08,
-      "forum_url": null
-    },
-    {
-      "thread_id": "225432",
-      "source": "let",
-      "provider": "Epiture",
-      "title": "Epiture | Korea KVM $20/Yr (First 10 $12) | Downstream BGP VPS $4.40/Mo | $300 Giveaway | AS401450",
-      "url": "https://lowendtalk.com/discussion/225432/epiture-korea-kvm-20-yr-first-10-12-downstream-bgp-vps-4-40-mo-300-giveaway-as401450",
-      "vendor_url": null,
-      "author": "justiceserv",
-      "posted": "Wed, 23 Dec 2026 10:11:26 +0000",
-      "age_days": 6,
-      "age_status": "NEW",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 49,
-        "vendor_reply_count": 2,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:51+00:00"
-      },
-      "event_type": "holiday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 20.0,
-          "currency": "$",
-          "cycle": "year"
-        },
-        {
-          "amount": 4.4,
-          "currency": "$",
-          "cycle": "month"
-        }
-      ],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.17,
-      "score": 17,
-      "annual_eur": 18.4,
-      "forum_url": null
-    },
-    {
       "thread_id": "224206",
       "source": "let",
       "provider": "Netfront BF 2026 Thread",
@@ -280,7 +401,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:53+00:00"
+        "fetched_at": "2026-12-30T06:38:46+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -346,7 +467,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:54+00:00"
+        "fetched_at": "2026-12-30T06:38:47+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -441,7 +562,7 @@
             "offset": 115
           }
         ],
-        "fetched_at": "2026-12-30T05:25:54+00:00"
+        "fetched_at": "2026-12-30T06:38:47+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -483,64 +604,6 @@
       "forum_url": null
     },
     {
-      "thread_id": "223696",
-      "source": "let",
-      "provider": "servury",
-      "title": "[Black Friday Specials] Servury: No-KYC Encrypted VPS from $4.99/mo – 30% OFF + 10x GIVEAWAY!",
-      "url": "https://lowendtalk.com/discussion/223696/black-friday-specials-servury-no-kyc-encrypted-vps-from-4-99-mo-30-off-10x-giveaway",
-      "vendor_url": null,
-      "author": "servury",
-      "posted": "Sun, 22 Nov 2026 14:52:41 +0000",
-      "age_days": 37,
-      "age_status": "STALE",
-      "availability": "UNVERIFIED_STALE",
-      "replies": {
-        "reply_count": 52,
-        "vendor_reply_count": 0,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:55+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "最高 30% off",
-        "percent_max": 30,
-        "recurring": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 4.99,
-          "currency": "$",
-          "cycle": "month"
-        }
-      ],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.33,
-      "score": 52,
-      "annual_eur": 55.09,
-      "forum_url": null
-    },
-    {
       "thread_id": "224989",
       "source": "let",
       "provider": "CentrixNodes",
@@ -559,7 +622,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:56+00:00"
+        "fetched_at": "2026-12-30T06:38:48+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -647,7 +710,7 @@
             "offset": 498
           }
         ],
-        "fetched_at": "2026-12-30T05:25:59+00:00"
+        "fetched_at": "2026-12-30T06:38:51+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -712,7 +775,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:59+00:00"
+        "fetched_at": "2026-12-30T06:38:51+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -770,7 +833,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:59+00:00"
+        "fetched_at": "2026-12-30T06:38:51+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -848,7 +911,7 @@
             "offset": 58
           }
         ],
-        "fetched_at": "2026-12-30T05:26:00+00:00"
+        "fetched_at": "2026-12-30T06:38:52+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -946,7 +1009,7 @@
             "offset": 52
           }
         ],
-        "fetched_at": "2026-12-30T05:26:00+00:00"
+        "fetched_at": "2026-12-30T06:38:52+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1006,7 +1069,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:01+00:00"
+        "fetched_at": "2026-12-30T06:38:52+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1068,7 +1131,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:01+00:00"
+        "fetched_at": "2026-12-30T06:38:52+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -1192,7 +1255,7 @@
             "offset": 1474
           }
         ],
-        "fetched_at": "2026-12-30T05:26:01+00:00"
+        "fetched_at": "2026-12-30T06:38:52+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -1260,7 +1323,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:03+00:00"
+        "fetched_at": "2026-12-30T06:38:54+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -1370,7 +1433,7 @@
             "offset": 13
           }
         ],
-        "fetched_at": "2026-12-30T05:26:05+00:00"
+        "fetched_at": "2026-12-30T06:38:56+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1428,7 +1491,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:06+00:00"
+        "fetched_at": "2026-12-30T06:38:57+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -1506,7 +1569,7 @@
             "offset": 27
           }
         ],
-        "fetched_at": "2026-12-30T05:26:08+00:00"
+        "fetched_at": "2026-12-30T06:38:59+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1563,7 +1626,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:11+00:00"
+        "fetched_at": "2026-12-30T06:39:01+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1630,7 +1693,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:12+00:00"
+        "fetched_at": "2026-12-30T06:39:02+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1712,7 +1775,7 @@
             "offset": 43
           }
         ],
-        "fetched_at": "2026-12-30T05:26:12+00:00"
+        "fetched_at": "2026-12-30T06:39:02+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -1825,7 +1888,7 @@
             "offset": 62
           }
         ],
-        "fetched_at": "2026-12-30T05:26:13+00:00"
+        "fetched_at": "2026-12-30T06:39:03+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1883,7 +1946,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:15+00:00"
+        "fetched_at": "2026-12-30T06:39:05+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -1944,7 +2007,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:15+00:00"
+        "fetched_at": "2026-12-30T06:39:05+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2004,7 +2067,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:15+00:00"
+        "fetched_at": "2026-12-30T06:39:05+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2069,7 +2132,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:15+00:00"
+        "fetched_at": "2026-12-30T06:39:05+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2155,7 +2218,7 @@
             "offset": 16
           }
         ],
-        "fetched_at": "2026-12-30T05:26:17+00:00"
+        "fetched_at": "2026-12-30T06:39:06+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2218,7 +2281,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:17+00:00"
+        "fetched_at": "2026-12-30T06:39:07+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2276,7 +2339,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:18+00:00"
+        "fetched_at": "2026-12-30T06:39:08+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2334,7 +2397,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:18+00:00"
+        "fetched_at": "2026-12-30T06:39:08+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2396,7 +2459,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:19+00:00"
+        "fetched_at": "2026-12-30T06:39:09+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -2456,7 +2519,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:20+00:00"
+        "fetched_at": "2026-12-30T06:39:09+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -2558,7 +2621,7 @@
             "offset": 18
           }
         ],
-        "fetched_at": "2026-12-30T05:26:20+00:00"
+        "fetched_at": "2026-12-30T06:39:10+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2626,7 +2689,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:21+00:00"
+        "fetched_at": "2026-12-30T06:39:10+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2686,7 +2749,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:22+00:00"
+        "fetched_at": "2026-12-30T06:39:11+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2745,7 +2808,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:23+00:00"
+        "fetched_at": "2026-12-30T06:39:12+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2811,7 +2874,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:24+00:00"
+        "fetched_at": "2026-12-30T06:39:13+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2878,7 +2941,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:27+00:00"
+        "fetched_at": "2026-12-30T06:39:15+00:00"
       },
       "event_type": "anniversary",
       "discount": {
@@ -2938,7 +3001,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:29+00:00"
+        "fetched_at": "2026-12-30T06:39:17+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3003,7 +3066,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:30+00:00"
+        "fetched_at": "2026-12-30T06:39:18+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3064,7 +3127,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:31+00:00"
+        "fetched_at": "2026-12-30T06:39:19+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3124,7 +3187,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:33+00:00"
+        "fetched_at": "2026-12-30T06:39:20+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -3188,7 +3251,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:35+00:00"
+        "fetched_at": "2026-12-30T06:39:22+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -3256,7 +3319,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:35+00:00"
+        "fetched_at": "2026-12-30T06:39:22+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -3319,7 +3382,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:37+00:00"
+        "fetched_at": "2026-12-30T06:39:24+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3380,7 +3443,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:37+00:00"
+        "fetched_at": "2026-12-30T06:39:24+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3458,7 +3521,7 @@
             "offset": 145
           }
         ],
-        "fetched_at": "2026-12-30T05:26:39+00:00"
+        "fetched_at": "2026-12-30T06:39:25+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3516,7 +3579,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:39+00:00"
+        "fetched_at": "2026-12-30T06:39:26+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -3579,7 +3642,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:39+00:00"
+        "fetched_at": "2026-12-30T06:39:26+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3643,7 +3706,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:41+00:00"
+        "fetched_at": "2026-12-30T06:39:28+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -3759,7 +3822,7 @@
             "offset": 1769
           }
         ],
-        "fetched_at": "2026-12-30T05:26:44+00:00"
+        "fetched_at": "2026-12-30T06:39:30+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3822,7 +3885,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:45+00:00"
+        "fetched_at": "2026-12-30T06:39:31+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3882,7 +3945,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:45+00:00"
+        "fetched_at": "2026-12-30T06:39:31+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3940,7 +4003,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:46+00:00"
+        "fetched_at": "2026-12-30T06:39:32+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4030,7 +4093,7 @@
             "offset": 3
           }
         ],
-        "fetched_at": "2026-12-30T05:26:47+00:00"
+        "fetched_at": "2026-12-30T06:39:33+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4068,73 +4131,6 @@
       "score": 3,
       "annual_eur": null,
       "forum_url": null
-    },
-    {
-      "thread_id": "222883",
-      "source": "let",
-      "provider": "DeluxHost.net",
-      "title": "DeluxHost.net | Pre-Black Friday | X Series back from €6/yr | Storage VPS & Storage Boxes! | NL",
-      "url": "https://lowendtalk.com/discussion/222883/deluxhost-net-pre-black-friday-x-series-back-from-6-yr-storage-vps-storage-boxes-nl",
-      "vendor_url": "https://deluxhost.net?ref=LYDWQ9LE",
-      "author": "DeluxHost",
-      "posted": "Mon, 02 Nov 2026 19:12:22 +0000",
-      "age_days": 57,
-      "age_status": "STALE",
-      "availability": "UNVERIFIED_STALE",
-      "replies": {
-        "reply_count": 47,
-        "vendor_reply_count": 7,
-        "status": "ON_SALE",
-        "source": "user",
-        "evidence": {
-          "status": "ON_SALE",
-          "author": null,
-          "is_vendor": false,
-          "datetime": "2026-12-03T04:21:31+00:00",
-          "match": "restocked",
-          "snippet": "Storage-1 and 2 was restocked!!! I just got a storage 2. My invoice ID is \"Invoice 0312-16695-2026\"/#24226, @DeluxHost",
-          "comment_id": "4994132",
-          "offset": 20
-        },
-        "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:48+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 6.0,
-          "currency": "€",
-          "cycle": "year"
-        }
-      ],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.17,
-      "score": 27,
-      "annual_eur": 6.0,
-      "forum_url": "https://lowseek.ai/d/1935"
     },
     {
       "thread_id": "leb-power-your-ai-agent-workloads-with-vpspioneer-in-france-and-turkiye",
@@ -4413,25 +4409,25 @@
       "forum_url": null
     },
     {
-      "thread_id": "223948",
+      "thread_id": "225540",
       "source": "let",
-      "provider": "DartNode Black Friday 2026",
-      "title": "DartNode Black Friday 2026 | 32 Flash Drops | 9950X, Legion Go 2 & Switch 2 Giveaway | Live Stream",
-      "url": "https://lowendtalk.com/discussion/223948/dartnode-black-friday-2026-32-flash-drops-9950x-legion-go-2-switch-2-giveaway-live-stream",
+      "provider": "Ian_Dot_Tech",
+      "title": "Santa Got You Socks Again? PureVoltage Has You Covered! Win an Apple Watch SE 3!",
+      "url": "https://lowendtalk.com/discussion/225540/santa-got-you-socks-again-purevoltage-has-you-covered-win-an-apple-watch-se-3",
       "vendor_url": null,
-      "author": "DartNode",
-      "posted": "Fri, 27 Nov 2026 06:02:11 +0000",
-      "age_days": 32,
-      "age_status": "STALE",
-      "availability": "UNVERIFIED_STALE",
+      "author": "Ian_Dot_Tech",
+      "posted": "Fri, 25 Dec 2026 17:16:35 +0000",
+      "age_days": 4,
+      "age_status": "NEW",
+      "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 40,
+        "reply_count": 41,
         "vendor_reply_count": 0,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:43+00:00"
+        "fetched_at": "2026-12-30T06:38:34+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4465,25 +4461,25 @@
       "forum_url": null
     },
     {
-      "thread_id": "225540",
+      "thread_id": "222735",
       "source": "let",
-      "provider": "Ian_Dot_Tech",
-      "title": "Santa Got You Socks Again? PureVoltage Has You Covered! Win an Apple Watch SE 3!",
-      "url": "https://lowendtalk.com/discussion/225540/santa-got-you-socks-again-purevoltage-has-you-covered-win-an-apple-watch-se-3",
+      "provider": "NameBig",
+      "title": "[GIVEAWAY] MailBig & HostDzire Special: 25x Mail + 10x VPS (LAX/SFO/SG) – Black-Friday Page Live",
+      "url": "https://lowendtalk.com/discussion/222735/giveaway-mailbig-hostdzire-special-25x-mail-10x-vps-lax-sfo-sg-black-friday-page-live",
       "vendor_url": null,
-      "author": "Ian_Dot_Tech",
-      "posted": "Fri, 25 Dec 2026 17:16:35 +0000",
-      "age_days": 4,
-      "age_status": "NEW",
-      "availability": "UNVERIFIED",
+      "author": "NameBig",
+      "posted": "Fri, 30 Oct 2026 05:48:10 +0000",
+      "age_days": 61,
+      "age_status": "STALE",
+      "availability": "UNVERIFIED_STALE",
       "replies": {
-        "reply_count": 38,
+        "reply_count": 60,
         "vendor_reply_count": 0,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:45+00:00"
+        "fetched_at": "2026-12-30T06:38:35+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4529,13 +4525,65 @@
       "age_status": "STALE",
       "availability": "UNVERIFIED_STALE",
       "replies": {
-        "reply_count": 49,
+        "reply_count": 52,
         "vendor_reply_count": 22,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:47+00:00"
+        "fetched_at": "2026-12-30T06:38:36+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.0,
+      "score": 25,
+      "annual_eur": null,
+      "forum_url": null
+    },
+    {
+      "thread_id": "223948",
+      "source": "let",
+      "provider": "DartNode Black Friday 2026",
+      "title": "DartNode Black Friday 2026 | 32 Flash Drops | 9950X, Legion Go 2 & Switch 2 Giveaway | Live Stream",
+      "url": "https://lowendtalk.com/discussion/223948/dartnode-black-friday-2026-32-flash-drops-9950x-legion-go-2-switch-2-giveaway-live-stream",
+      "vendor_url": null,
+      "author": "DartNode",
+      "posted": "Fri, 27 Nov 2026 06:02:11 +0000",
+      "age_days": 33,
+      "age_status": "STALE",
+      "availability": "UNVERIFIED_STALE",
+      "replies": {
+        "reply_count": 40,
+        "vendor_reply_count": 0,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-30T06:38:41+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4587,7 +4635,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:50+00:00"
+        "fetched_at": "2026-12-30T06:38:45+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -4625,58 +4673,6 @@
       "forum_url": null
     },
     {
-      "thread_id": "222735",
-      "source": "let",
-      "provider": "NameBig",
-      "title": "[GIVEAWAY] MailBig & HostDzire Special: 25x Mail + 10x VPS (LAX/SFO/SG) – Black-Friday Page Live",
-      "url": "https://lowendtalk.com/discussion/222735/giveaway-mailbig-hostdzire-special-25x-mail-10x-vps-lax-sfo-sg-black-friday-page-live",
-      "vendor_url": null,
-      "author": "NameBig",
-      "posted": "Fri, 30 Oct 2026 05:48:10 +0000",
-      "age_days": 60,
-      "age_status": "STALE",
-      "availability": "UNVERIFIED_STALE",
-      "replies": {
-        "reply_count": 57,
-        "vendor_reply_count": 0,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:52+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.0,
-      "score": 25,
-      "annual_eur": null,
-      "forum_url": null
-    },
-    {
       "thread_id": "224954",
       "source": "let",
       "provider": "OWN.TN",
@@ -4695,7 +4691,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:54+00:00"
+        "fetched_at": "2026-12-30T06:38:47+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -4747,7 +4743,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:56+00:00"
+        "fetched_at": "2026-12-30T06:38:48+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -4803,7 +4799,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:58+00:00"
+        "fetched_at": "2026-12-30T06:38:50+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4857,7 +4853,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:58+00:00"
+        "fetched_at": "2026-12-30T06:38:50+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4913,7 +4909,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:25:59+00:00"
+        "fetched_at": "2026-12-30T06:38:51+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4965,7 +4961,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:01+00:00"
+        "fetched_at": "2026-12-30T06:38:52+00:00"
       },
       "event_type": "restock",
       "discount": {
@@ -5019,7 +5015,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:07+00:00"
+        "fetched_at": "2026-12-30T06:38:58+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5071,7 +5067,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:14+00:00"
+        "fetched_at": "2026-12-30T06:39:04+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5123,7 +5119,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:14+00:00"
+        "fetched_at": "2026-12-30T06:39:04+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -5165,7 +5161,7 @@
       "vendor_url": null,
       "author": "SmartHost",
       "posted": "Mon, 30 Nov 2026 05:40:15 +0000",
-      "age_days": 29,
+      "age_days": 30,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
@@ -5175,7 +5171,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:15+00:00"
+        "fetched_at": "2026-12-30T06:39:05+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -5247,7 +5243,7 @@
             "offset": 12
           }
         ],
-        "fetched_at": "2026-12-30T05:26:26+00:00"
+        "fetched_at": "2026-12-30T06:39:14+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -5299,7 +5295,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:28+00:00"
+        "fetched_at": "2026-12-30T06:39:16+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -5385,7 +5381,7 @@
             "offset": 11
           }
         ],
-        "fetched_at": "2026-12-30T05:26:29+00:00"
+        "fetched_at": "2026-12-30T06:39:17+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5437,7 +5433,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:31+00:00"
+        "fetched_at": "2026-12-30T06:39:19+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -5489,7 +5485,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:32+00:00"
+        "fetched_at": "2026-12-30T06:39:20+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -5543,7 +5539,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:32+00:00"
+        "fetched_at": "2026-12-30T06:39:20+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5597,7 +5593,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:33+00:00"
+        "fetched_at": "2026-12-30T06:39:20+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5651,7 +5647,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:33+00:00"
+        "fetched_at": "2026-12-30T06:39:20+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -5703,7 +5699,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:34+00:00"
+        "fetched_at": "2026-12-30T06:39:21+00:00"
       },
       "event_type": "restock",
       "discount": {
@@ -5758,7 +5754,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:38+00:00"
+        "fetched_at": "2026-12-30T06:39:24+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5800,7 +5796,7 @@
       "vendor_url": null,
       "author": "Hassan",
       "posted": "Thu, 26 Nov 2026 05:35:39 +0000",
-      "age_days": 33,
+      "age_days": 34,
       "age_status": "STALE",
       "availability": "UNVERIFIED_STALE",
       "replies": {
@@ -5810,7 +5806,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:42+00:00"
+        "fetched_at": "2026-12-30T06:39:28+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5862,7 +5858,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:43+00:00"
+        "fetched_at": "2026-12-30T06:39:29+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5920,7 +5916,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-30T05:26:44+00:00"
+        "fetched_at": "2026-12-30T06:39:30+00:00"
       },
       "event_type": "anniversary",
       "discount": {
@@ -5994,7 +5990,7 @@
             "offset": 0
           }
         ],
-        "fetched_at": "2026-12-30T05:26:46+00:00"
+        "fetched_at": "2026-12-30T06:39:32+00:00"
       },
       "event_type": "sale",
       "discount": {

@@ -1,13 +1,14 @@
 | 来源 | 厂商 | 活动性质 | 力度 | 配置/CPU | 旗舰价 | 状态 | 置信度 |
 |---|---|---|---|---|---|---|---|
-| LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 待确认(较旧) | 0.67 |
 | LET | KhanWebHost | 节日促销 | 循环/永久 | — | $5/年 | 待确认 | 0.33 |
-| LET | yongsiklee | 常规促销 | 最高 47% off | — | $6/季 | 待确认 | 0.33 |
 | LET | Epiture | 节日促销 | — | — | $20/年 | 待确认 | 0.17 |
+| LET | servury | 黑五 | 最高 30% off | — | $4.99/月 | 待确认(较旧) | 0.33 |
+| LET | yongsiklee | 常规促销 | 最高 47% off | — | $6/季 | 待确认 | 0.33 |
+| LET | CometVPS Black Friday 2026 | 黑五 | — | — | $12.99/年 | 待确认(较旧) | 0.17 |
+| LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 待确认(较旧) | 0.67 |
 | LET | Netfront BF 2026 Thread | 常规促销 | — | 1C/1G/20GSSD | $28/年 | 待确认 | 0.67 |
 | LET | NEW YEAR 2027 | 节日促销 | — | — | $7/年 | 待确认 | 0.17 |
 | LET | EnderHost | 黑五 | 循环/永久 · 最高 2% off | — | $29.38/年 | 售罄 | 0.33 |
-| LET | servury | 黑五 | 最高 30% off | — | $4.99/月 | 待确认(较旧) | 0.33 |
 | LET | CentrixNodes | 常规帖 | — | — | $7/年 | 待确认 | 0.17 |
 | LET | PureVoltage | 黑五 | double bandwidth | — | $75/年 | 补货中 | 0.33 |
 | LET | Antihost | 常规促销 | 循环/永久 · 最高 30% off | — | $23.88/年 | 待确认 | 0.33 |
@@ -58,16 +59,15 @@
 | LET | prepaid.eu | 常规帖 | — | — | €3/月 | 待确认 | 0.17 |
 | LET | NAT VPS | 常规帖 | — | — | $11/年 | 待确认 | 0.17 |
 | LET | tinydedi.com | 常规帖 | — | 8C / Ryzen 7 5700U | — | 售罄 | 0.33 |
-| LET | DeluxHost.net | 黑五 | — | — | €6/年 | 待确认(较旧) | 0.17 |
 | LEB | Power Your AI Agent Workloads with VPSPi | 常规帖 | — | 6C/12G/100GNVMe | $54.9/年 | 待确认 | 0.67 |
 | LEB | I Heard a Rumor About Godlike.Host | 常规帖 | 码 LEB50 | 2C/4G/50GNVMe / Ryzen 9 9950X3D | $1.83/月 | 待确认 | 1.00 |
 | LEB | ServerHost’s OpenClaw VPS Lineup in Now  | 上新/回归 | — | 16G | $49.99/年 | 待确认 | 0.33 |
 | LEB | DediRock | 黑五 | — | 1C/2G/30GSSD | $12.88/年 | 待确认 | 0.67 |
-| LET | DartNode Black Friday 2026 | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
 | LET | Ian_Dot_Tech | 黑五 | — | — | — | 待确认 | 0.00 |
-| LET | dustinc | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
-| LET | SmokyHosts | 节日促销 | double ram | — | — | 待确认 | 0.17 |
 | LET | NameBig | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
+| LET | dustinc | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
+| LET | DartNode Black Friday 2026 | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
+| LET | SmokyHosts | 节日促销 | double ram | — | — | 待确认 | 0.17 |
 | LET | OWN.TN | 节日促销 | 最高 58% off | — | — | 待确认 | 0.17 |
 | LET | VM6 UK VPS | 节日促销 | — | EPYC 7642 | — | 在售 | 0.17 |
 | LET | fiberstate | 黑五 | double bandwidth | — | — | 待确认(较旧) | 0.17 |
