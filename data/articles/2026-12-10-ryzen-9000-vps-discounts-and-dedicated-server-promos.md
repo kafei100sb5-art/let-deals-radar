@@ -1,4 +1,4 @@
-﻿---
+---
 slug: 2026-12-10-ryzen-9000-vps-discounts-and-dedicated-server-promos
 title: 2026-12-10 低价 VPS 市场观察：7 日活跃帖降至 18 条，独立服务器与 Ryzen 9000 折扣帖成为新增主力
 date: 2026-12-10
