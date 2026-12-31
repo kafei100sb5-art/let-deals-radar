@@ -1,7 +1,8 @@
 | 来源 | 厂商 | 活动性质 | 力度 | 配置/CPU | 旗舰价 | 状态 | 置信度 |
 |---|---|---|---|---|---|---|---|
-| LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 待确认(较旧) | 0.67 |
+| LET | HOST-C Burst Hour today 10:47 UTC | 常规帖 | 码 PAYS | — | €7.41/月 | 待确认 | 0.33 |
 | LET | Epiture | 节日促销 | — | — | $20/年 | 待确认 | 0.17 |
+| LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 待确认(较旧) | 0.67 |
 | LET | AntoineCElypse | 常规帖 | 循环/永久 | 4G/50GSSD | — | 待确认 | 0.50 |
 | LET | CentrixNodes | 常规帖 | — | — | $7/年 | 待确认 | 0.17 |
 | LET | natvps.cc | 上新/回归 | — | — | $4.4/年 | 在售 | 0.17 |
@@ -45,7 +46,6 @@
 | LET | SmokyHosts | 周年庆 | — | — | $11.11/年 | 待确认 | 0.17 |
 | LET | ST-Hosting | 常规帖 | 循环/永久 | 8G/50GNVMe | €49/年 | 待确认 | 0.67 |
 | LET | NaranjaTech Black Friday 2026 | 黑五 | — | — | €12/年 | 待确认(较旧) | 0.17 |
-| LET | HOST-C Burst Hour today 10:47 UTC | 常规帖 | 码 PAYS | — | €7.41/月 | 待确认 | 0.33 |
 | LET | HostNoc | 常规促销 | 循环/永久 · 最高 10% off · 码 LET10 | — | $44.99/月 | 待确认 | 0.33 |
 | LET | vpsnerds.com | 节日促销 | — | — | $18/年 | 待确认 | 0.17 |
 | LET | NYC Location | 常规促销 | 最高 50% off | — | $4/月 | 待确认 | 0.33 |
@@ -63,6 +63,7 @@
 | LEB | ServerHost’s OpenClaw VPS Lineup in Now  | 上新/回归 | — | 16G | $49.99/年 | 待确认 | 0.33 |
 | LEB | DediRock | 黑五 | — | 1C/2G/30GSSD | $12.88/年 | 待确认 | 0.67 |
 | LET | Ian_Dot_Tech | 黑五 | — | — | — | 待确认 | 0.00 |
+| LET | Tencent Cloud VPS | 常规帖 | 码 WON | — | — | 待确认 | 0.17 |
 | LET | dustinc | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
 | LET | SmokyHosts | 节日促销 | double ram | — | — | 待确认 | 0.17 |
 | LET | DediRock | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
@@ -71,7 +72,6 @@
 | LET | fiberstate | 黑五 | double bandwidth | — | — | 待确认(较旧) | 0.17 |
 | LET | superlow | 节日促销 | 最高 20% off | — | — | 待确认 | 0.17 |
 | LET | OWN.TN | 节日促销 | 最高 58% off | — | — | 待确认 | 0.17 |
-| LET | Tencent Cloud VPS | 常规帖 | 码 WON | — | — | 待确认 | 0.17 |
 | LET | DartNode Black Friday 2026 | 黑五 | — | — | — | 待确认(较旧) | 0.00 |
 | LET | Christmas Special | 节日促销 | 最高 80% off · 码 CELEBRATE80 | EPYC 9534 | — | 待确认 | 0.33 |
 | LET | VM6 UK VPS | 节日促销 | — | EPYC 7642 | — | 在售 | 0.17 |
