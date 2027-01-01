@@ -1,6 +1,6 @@
 {
   "source": "LowEndTalk Offers + LowEndBox",
-  "generated_at": "2027-01-01T07:04:08+00:00",
+  "generated_at": "2027-01-01T07:18:00+00:00",
   "count": 92,
   "by_source": {
     "let": 88,
@@ -27,7 +27,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:28+00:00"
+        "fetched_at": "2027-01-01T07:16:59+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -87,7 +87,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:29+00:00"
+        "fetched_at": "2027-01-01T07:17:00+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -175,7 +175,7 @@
             "offset": 102
           }
         ],
-        "fetched_at": "2027-01-01T07:02:35+00:00"
+        "fetched_at": "2027-01-01T07:17:04+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -244,7 +244,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:39+00:00"
+        "fetched_at": "2027-01-01T07:17:06+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -302,7 +302,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:40+00:00"
+        "fetched_at": "2027-01-01T07:17:07+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -385,7 +385,7 @@
             "offset": 58
           }
         ],
-        "fetched_at": "2027-01-01T07:02:46+00:00"
+        "fetched_at": "2027-01-01T07:17:10+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -453,7 +453,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:52+00:00"
+        "fetched_at": "2027-01-01T07:17:14+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -511,7 +511,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:53+00:00"
+        "fetched_at": "2027-01-01T07:17:15+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -571,7 +571,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:55+00:00"
+        "fetched_at": "2027-01-01T07:17:16+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -630,7 +630,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:57+00:00"
+        "fetched_at": "2027-01-01T07:17:17+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -693,7 +693,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:58+00:00"
+        "fetched_at": "2027-01-01T07:17:18+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -771,7 +771,7 @@
             "offset": 43
           }
         ],
-        "fetched_at": "2027-01-01T07:03:00+00:00"
+        "fetched_at": "2027-01-01T07:17:19+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -834,7 +834,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:00+00:00"
+        "fetched_at": "2027-01-01T07:17:19+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -892,7 +892,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:03+00:00"
+        "fetched_at": "2027-01-01T07:17:21+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1020,7 +1020,7 @@
             "offset": 1474
           }
         ],
-        "fetched_at": "2027-01-01T07:03:05+00:00"
+        "fetched_at": "2027-01-01T07:17:22+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -1088,7 +1088,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:08+00:00"
+        "fetched_at": "2027-01-01T07:17:24+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1154,7 +1154,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:08+00:00"
+        "fetched_at": "2027-01-01T07:17:24+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -1219,7 +1219,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:10+00:00"
+        "fetched_at": "2027-01-01T07:17:25+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1332,7 +1332,7 @@
             "offset": 62
           }
         ],
-        "fetched_at": "2027-01-01T07:03:11+00:00"
+        "fetched_at": "2027-01-01T07:17:26+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1390,7 +1390,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:13+00:00"
+        "fetched_at": "2027-01-01T07:17:27+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1500,7 +1500,7 @@
             "offset": 69
           }
         ],
-        "fetched_at": "2027-01-01T07:03:16+00:00"
+        "fetched_at": "2027-01-01T07:17:28+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1562,7 +1562,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:17+00:00"
+        "fetched_at": "2027-01-01T07:17:29+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1624,7 +1624,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:19+00:00"
+        "fetched_at": "2027-01-01T07:17:31+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -1690,7 +1690,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:20+00:00"
+        "fetched_at": "2027-01-01T07:17:31+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -1785,7 +1785,7 @@
             "offset": 115
           }
         ],
-        "fetched_at": "2027-01-01T07:03:20+00:00"
+        "fetched_at": "2027-01-01T07:17:31+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1835,7 +1835,7 @@
       "vendor_url": null,
       "author": "PureVoltage",
       "posted": "Fri, 27 Nov 2026 07:15:45 +0000",
-      "age_days": 34,
+      "age_days": 35,
       "age_status": "STALE",
       "availability": "RESTOCKING",
       "replies": {
@@ -1865,7 +1865,7 @@
             "offset": 498
           }
         ],
-        "fetched_at": "2027-01-01T07:03:22+00:00"
+        "fetched_at": "2027-01-01T07:17:32+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1930,7 +1930,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:22+00:00"
+        "fetched_at": "2027-01-01T07:17:32+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2018,7 +2018,7 @@
             "offset": 52
           }
         ],
-        "fetched_at": "2027-01-01T07:03:22+00:00"
+        "fetched_at": "2027-01-01T07:17:32+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2078,7 +2078,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:23+00:00"
+        "fetched_at": "2027-01-01T07:17:32+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2140,7 +2140,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:23+00:00"
+        "fetched_at": "2027-01-01T07:17:32+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -2204,7 +2204,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:25+00:00"
+        "fetched_at": "2027-01-01T07:17:33+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -2254,7 +2254,7 @@
       "vendor_url": null,
       "author": "NetDynamics24",
       "posted": "Sun, 08 Nov 2026 07:14:18 +0000",
-      "age_days": 53,
+      "age_days": 54,
       "age_status": "STALE",
       "availability": "ON_SALE",
       "replies": {
@@ -2314,7 +2314,7 @@
             "offset": 13
           }
         ],
-        "fetched_at": "2027-01-01T07:03:28+00:00"
+        "fetched_at": "2027-01-01T07:17:35+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2392,7 +2392,7 @@
             "offset": 27
           }
         ],
-        "fetched_at": "2027-01-01T07:03:30+00:00"
+        "fetched_at": "2027-01-01T07:17:36+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2449,7 +2449,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:33+00:00"
+        "fetched_at": "2027-01-01T07:17:38+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2516,7 +2516,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:37+00:00"
+        "fetched_at": "2027-01-01T07:17:40+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -2597,7 +2597,7 @@
             "offset": 16
           }
         ],
-        "fetched_at": "2027-01-01T07:03:38+00:00"
+        "fetched_at": "2027-01-01T07:17:41+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2660,7 +2660,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:39+00:00"
+        "fetched_at": "2027-01-01T07:17:41+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2718,7 +2718,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:39+00:00"
+        "fetched_at": "2027-01-01T07:17:41+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2780,7 +2780,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:41+00:00"
+        "fetched_at": "2027-01-01T07:17:42+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -2840,7 +2840,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:42+00:00"
+        "fetched_at": "2027-01-01T07:17:43+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -2942,7 +2942,7 @@
             "offset": 18
           }
         ],
-        "fetched_at": "2027-01-01T07:03:42+00:00"
+        "fetched_at": "2027-01-01T07:17:43+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -3010,7 +3010,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:44+00:00"
+        "fetched_at": "2027-01-01T07:17:44+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -3066,7 +3066,7 @@
       "vendor_url": null,
       "author": "tvLiam",
       "posted": "Thu, 10 Dec 2026 07:07:56 +0000",
-      "age_days": 21,
+      "age_days": 22,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
@@ -3076,7 +3076,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:46+00:00"
+        "fetched_at": "2027-01-01T07:17:45+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3143,7 +3143,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:47+00:00"
+        "fetched_at": "2027-01-01T07:17:46+00:00"
       },
       "event_type": "anniversary",
       "discount": {
@@ -3203,7 +3203,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:49+00:00"
+        "fetched_at": "2027-01-01T07:17:47+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3268,7 +3268,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:51+00:00"
+        "fetched_at": "2027-01-01T07:17:49+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3329,7 +3329,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:53+00:00"
+        "fetched_at": "2027-01-01T07:17:50+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -3393,7 +3393,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:55+00:00"
+        "fetched_at": "2027-01-01T07:17:51+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -3461,7 +3461,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:56+00:00"
+        "fetched_at": "2027-01-01T07:17:51+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -3524,7 +3524,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:59+00:00"
+        "fetched_at": "2027-01-01T07:17:54+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3585,7 +3585,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:59+00:00"
+        "fetched_at": "2027-01-01T07:17:54+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3663,7 +3663,7 @@
             "offset": 145
           }
         ],
-        "fetched_at": "2027-01-01T07:04:01+00:00"
+        "fetched_at": "2027-01-01T07:17:55+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3721,7 +3721,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:04:01+00:00"
+        "fetched_at": "2027-01-01T07:17:55+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -3784,7 +3784,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:04:01+00:00"
+        "fetched_at": "2027-01-01T07:17:55+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3848,7 +3848,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:04:05+00:00"
+        "fetched_at": "2027-01-01T07:17:57+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -3964,7 +3964,7 @@
             "offset": 1769
           }
         ],
-        "fetched_at": "2027-01-01T07:04:08+00:00"
+        "fetched_at": "2027-01-01T07:17:59+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4237,13 +4237,13 @@
       "age_status": "NEW",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 40,
+        "reply_count": 42,
         "vendor_reply_count": 0,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:25+00:00"
+        "fetched_at": "2027-01-01T07:16:57+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4295,7 +4295,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:31+00:00"
+        "fetched_at": "2027-01-01T07:17:01+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4367,7 +4367,7 @@
             "offset": 12
           }
         ],
-        "fetched_at": "2027-01-01T07:02:33+00:00"
+        "fetched_at": "2027-01-01T07:17:03+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -4419,7 +4419,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:34+00:00"
+        "fetched_at": "2027-01-01T07:17:03+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -4471,7 +4471,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:37+00:00"
+        "fetched_at": "2027-01-01T07:17:05+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4523,7 +4523,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:37+00:00"
+        "fetched_at": "2027-01-01T07:17:05+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4575,7 +4575,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:42+00:00"
+        "fetched_at": "2027-01-01T07:17:08+00:00"
       },
       "event_type": "restock",
       "discount": {
@@ -4630,7 +4630,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:44+00:00"
+        "fetched_at": "2027-01-01T07:17:09+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4685,7 +4685,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:47+00:00"
+        "fetched_at": "2027-01-01T07:17:11+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4737,7 +4737,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:49+00:00"
+        "fetched_at": "2027-01-01T07:17:12+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4791,7 +4791,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:50+00:00"
+        "fetched_at": "2027-01-01T07:17:13+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4843,7 +4843,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:02:52+00:00"
+        "fetched_at": "2027-01-01T07:17:14+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -4899,7 +4899,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:00+00:00"
+        "fetched_at": "2027-01-01T07:17:19+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4957,7 +4957,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:01+00:00"
+        "fetched_at": "2027-01-01T07:17:19+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5014,7 +5014,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:02+00:00"
+        "fetched_at": "2027-01-01T07:17:20+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -5070,7 +5070,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:13+00:00"
+        "fetched_at": "2027-01-01T07:17:27+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -5122,7 +5122,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:14+00:00"
+        "fetched_at": "2027-01-01T07:17:27+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -5187,7 +5187,7 @@
           "offset": 110
         },
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:15+00:00"
+        "fetched_at": "2027-01-01T07:17:28+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -5241,7 +5241,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:18+00:00"
+        "fetched_at": "2027-01-01T07:17:30+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5297,7 +5297,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:22+00:00"
+        "fetched_at": "2027-01-01T07:17:32+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5349,7 +5349,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:24+00:00"
+        "fetched_at": "2027-01-01T07:17:32+00:00"
       },
       "event_type": "restock",
       "discount": {
@@ -5403,7 +5403,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:35+00:00"
+        "fetched_at": "2027-01-01T07:17:39+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5455,7 +5455,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:37+00:00"
+        "fetched_at": "2027-01-01T07:17:40+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -5497,7 +5497,7 @@
       "vendor_url": null,
       "author": "Shakib",
       "posted": "Tue, 20 Oct 2026 07:07:12 +0000",
-      "age_days": 72,
+      "age_days": 73,
       "age_status": "STALE",
       "availability": "ON_SALE",
       "replies": {
@@ -5537,7 +5537,7 @@
             "offset": 11
           }
         ],
-        "fetched_at": "2027-01-01T07:03:49+00:00"
+        "fetched_at": "2027-01-01T07:17:48+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5589,7 +5589,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:51+00:00"
+        "fetched_at": "2027-01-01T07:17:49+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -5641,7 +5641,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:53+00:00"
+        "fetched_at": "2027-01-01T07:17:50+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -5695,7 +5695,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:53+00:00"
+        "fetched_at": "2027-01-01T07:17:50+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5749,7 +5749,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:53+00:00"
+        "fetched_at": "2027-01-01T07:17:50+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5803,7 +5803,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:54+00:00"
+        "fetched_at": "2027-01-01T07:17:50+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -5855,7 +5855,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:03:59+00:00"
+        "fetched_at": "2027-01-01T07:17:54+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5907,7 +5907,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:04:06+00:00"
+        "fetched_at": "2027-01-01T07:17:58+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5959,7 +5959,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2027-01-01T07:04:08+00:00"
+        "fetched_at": "2027-01-01T07:17:59+00:00"
       },
       "event_type": "anniversary",
       "discount": {
