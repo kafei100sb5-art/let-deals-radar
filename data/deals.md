@@ -1,9 +1,9 @@
 | 来源 | 厂商 | 活动性质 | 力度 | 配置/CPU | 旗舰价 | 状态 | 置信度 |
 |---|---|---|---|---|---|---|---|
-| LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 售罄 | 0.67 |
 | LET | Servitro | 节日促销 | — | — | $12/年 | 待确认 | 0.17 |
-| LET | Gullo's Hosting | 上新/回归 | — | — | $0.99/年 | 待确认 | 0.17 |
 | LET | linveo.com | 节日促销 | — | 4G | $2.81/月 | 待确认 | 0.33 |
+| LET | Gullo's Hosting | 上新/回归 | — | — | $0.99/年 | 待确认 | 0.17 |
+| LET | ServerHost Black Friday | 黑五 | — | 2C/2G/50GNVMe | $7/年 | 售罄 | 0.67 |
 | LET | PrefixBay | 常规帖 | 码 LETFREE | — | $35/月 | 待确认 | 0.33 |
 | LET | natvps.cc | 上新/回归 | — | — | $4.4/年 | 在售 | 0.17 |
 | LET | RAVNIX | 黑五 | — | — | $49/年 | 在售 | 0.17 |
